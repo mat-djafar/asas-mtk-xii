@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CBT ASAS Matematika Kelas XII - SMAIT Al Ishlah Gorontalo</title>
+  <title>CBT ASAS Matematika (Wajib) Kelas XII - SMAIT Al Ishlah Gorontalo</title>
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -134,13 +134,13 @@
             />
           </div>
           <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-white/15 text-emerald-50 backdrop-blur-sm mb-2">
-            ASAS GANJIL TAHUN PELAJARAN 2026/2027
+            ASESMEN SUMATIF AKHIR SEMESTER
           </span>
           <h1 class="text-xl sm:text-2xl font-extrabold tracking-tight">
             SMA Islam Terpadu Al Ishlah Gorontalo
           </h1>
           <p class="text-xs sm:text-sm text-emerald-100 mt-1">
-            Sistem Asesmen Berbasis Komputer (CBT) • Kelas XII / Fase F
+            Sistem Asesmen Berbasis Komputer (CBT) • Fase F / Kelas XII
           </p>
         </div>
       </div>
@@ -197,7 +197,7 @@
               id="subject-select"
               class="w-full appearance-none pl-4 pr-10 py-3 rounded-xl border border-slate-300 bg-white text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 transition"
             >
-              <option value="Matematika" selected>Matematika</option>
+              <option value="Matematika" selected>Matematika (Wajib)</option>
             </select>
             <svg class="w-5 h-5 text-slate-400 absolute right-3.5 top-3.5 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
@@ -227,10 +227,11 @@
             <svg class="w-4 h-4 text-amber-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
             </svg>
-            Perhatian Sebelum Memulai:
+            Petunjuk Pengerjaan:
           </p>
           <ul class="list-disc list-inside text-amber-800 space-y-0.5 pl-1">
-            <li>Awali dengan berdoa dan kerjakan secara mandiri dengan jujur (amanah).</li>
+            <li>Awali dengan berdoa dan kerjakan soal secara mandiri dengan jujur (amanah).</li>
+            <li>Bacalah stimulus pada setiap soal dengan cermat sebelum menjawab.</li>
             <li>Dilarang berpindah tab atau membuka aplikasi lain selama ujian (tercatat otomatis).</li>
             <li>Ujian hanya dapat dikerjakan <strong>1 kali</strong> untuk mata pelajaran ini.</li>
           </ul>
@@ -268,7 +269,7 @@
           />
           <div class="min-w-0">
             <h2 id="exam-header-subject" class="text-sm sm:text-base font-bold text-slate-900 truncate">
-              Matematika (Kelas XII)
+              Matematika (Wajib) — Kelas XII
             </h2>
             <p class="text-[11px] sm:text-xs text-slate-500 truncate">
               <span id="exam-header-student" class="font-semibold text-brand-700">Nama Siswa</span> • SMAIT Al Ishlah Gorontalo
@@ -478,11 +479,11 @@
 
     const EXAM_CONFIG = {
       schoolName: "SMA Islam Terpadu Al Ishlah Gorontalo",
-      examTitle: "Asesmen Sumatif Akhir Semester (ASAS) Ganjil 2026/2027",
-      gradePhase: "Kelas XII / Fase F",
+      examTitle: "Asesmen Sumatif Akhir Semester (ASAS)",
+      gradePhase: "Fase F / Kelas XII",
       defaultSubject: "Matematika",
       durationMinutes: 60,
-      storagePrefix: "cbt_alishlah_mtk_xii_2026_"
+      storagePrefix: "cbt_alishlah_mtk_xii_tfkb_"
     };
 
     // Daftar Resmi 23 Peserta Ujian Matematika Kelas XII
@@ -524,9 +525,9 @@
 
     /**
      * =====================================================================
-     * 2. BANK SOAL ASAS GANJIL 2026/2027 - MATEMATIKA KELAS XII (25 SOAL)
+     * 2. BANK SOAL ASAS - MATEMATIKA (WAJIB) KELAS XII (25 SOAL)
      * =====================================================================
-     * Elemen: Bilangan; Aljabar dan Fungsi (Dirender dengan MathJax)
+     * Materi: Transformasi Fungsi & Kombinatorika (Aturan Pengisian Tempat dan Permutasi)
      */
     const BANK_SOAL_MTK_XII = [
       // ==================== BAGIAN A: PILIHAN GANDA (1–15) ====================
@@ -534,15 +535,15 @@
         id: "MTK12-01",
         type: "pg",
         question: formatStimulus(
-          "Dalam program tahfiz, Fahmi meneladani pesan QS. Al-Insyirah: 5–6 bahwa kemudahan datang setelah kesulitan, sehingga ia berlatih bertahap dan istiqamah. Pekan ke-1 ia menghafal $3$ ayat, lalu setiap pekan menambah $2$ ayat dari pekan sebelumnya ($3, 5, 7, \\dots$).",
-          "Banyak ayat yang dihafal Fahmi pada pekan ke-$12$ adalah ...."
+          "Allah menciptakan segala sesuatu menurut ukuran (QS. Al-Qamar: 49). Seorang pengrajin masjid memodelkan lengkung ornamen dengan $f(x) = x^2 + 1$, lalu menggesernya $3$ satuan ke kanan dan $2$ satuan ke bawah dengan ukuran yang presisi.",
+          "Persamaan fungsi hasil pergeseran tersebut adalah ...."
         ),
         options: [
-          { key: "A", text: "$22$ ayat" },
-          { key: "B", text: "$23$ ayat" },
-          { key: "C", text: "$25$ ayat" },
-          { key: "D", text: "$26$ ayat" },
-          { key: "E", text: "$27$ ayat" }
+          { key: "A", text: "$y = x^2 + 6x + 8$" },
+          { key: "B", text: "$y = x^2 - 6x + 10$" },
+          { key: "C", text: "$y = x^2 - 6x + 8$" },
+          { key: "D", text: "$y = x^2 - 6x + 12$" },
+          { key: "E", text: "$y = x^2 + 6x + 12$" }
         ],
         answer: "C"
       },
@@ -550,31 +551,31 @@
         id: "MTK12-02",
         type: "pg",
         question: formatStimulus(
-          "Seorang nelayan di pesisir Kota Gorontalo mencatat hasil tangkapannya. Pada minggu pertama ia memperoleh $45\\text{ kg}$ ikan, dan setiap minggu berikutnya hasil tangkapan bertambah tetap $8\\text{ kg}$.",
-          "Total hasil tangkapan dari minggu ke-$1$ sampai minggu ke-$10$ adalah ...."
+          "Bentuk grafik tidak berubah walau digeser, seperti sikap istiqamah yang tetap teguh walau keadaan berubah. Sebuah garis dinyatakan dengan $f(x) = 2x + 1$, lalu digeser $2$ satuan ke kiri.",
+          "Persamaan garis hasil pergeseran adalah ...."
         ),
         options: [
-          { key: "A", text: "$117\\text{ kg}$" },
-          { key: "B", text: "$810\\text{ kg}$" },
-          { key: "C", text: "$850\\text{ kg}$" },
-          { key: "D", text: "$1.170\\text{ kg}$" },
-          { key: "E", text: "$1.620\\text{ kg}$" }
+          { key: "A", text: "$y = 2x + 5$" },
+          { key: "B", text: "$y = 2x - 3$" },
+          { key: "C", text: "$y = 2x + 3$" },
+          { key: "D", text: "$y = 2x - 1$" },
+          { key: "E", text: "$y = 2x + 6$" }
         ],
-        answer: "B"
+        answer: "A"
       },
       {
         id: "MTK12-03",
         type: "pg",
         question: formatStimulus(
-          "Kelompok budidaya rumput laut di pesisir Gorontalo mencatat produksi bulanan yang membentuk barisan aritmetika. Produksi bulan ke-$3$ sebesar $140\\text{ kg}$ dan bulan ke-$7$ sebesar $300\\text{ kg}$.",
-          "Produksi rumput laut pada bulan ke-$12$ adalah ...."
+          "Pada kaligrafi cermin (<em>muthanna</em>), bagian kiri pola dimodelkan dengan $f(x) = 2x^2 + 3x - 1$. Bagian kanan dibuat dengan mencerminkannya terhadap sumbu $Y$, mengingat Allah meletakkan neraca keseimbangan (QS. Ar-Rahman: 7–8).",
+          "Persamaan fungsi untuk bagian kanan adalah ...."
         ),
         options: [
-          { key: "A", text: "$380\\text{ kg}$" },
-          { key: "B", text: "$420\\text{ kg}$" },
-          { key: "C", text: "$440\\text{ kg}$" },
-          { key: "D", text: "$460\\text{ kg}$" },
-          { key: "E", text: "$500\\text{ kg}$" }
+          { key: "A", text: "$y = -2x^2 - 3x + 1$" },
+          { key: "B", text: "$y = 2x^2 + 3x + 1$" },
+          { key: "C", text: "$y = -2x^2 + 3x + 1$" },
+          { key: "D", text: "$y = 2x^2 + 3x - 1$" },
+          { key: "E", text: "$y = 2x^2 - 3x - 1$" }
         ],
         answer: "E"
       },
@@ -582,31 +583,31 @@
         id: "MTK12-04",
         type: "pg",
         question: formatStimulus(
-          "Rani menyisihkan infak untuk panti asuhan. Pada bulan pertama ia berinfak $\\text{Rp}10.000,00$ dan setiap bulan berikutnya menambah $\\text{Rp}5.000,00$ dari bulan sebelumnya.",
-          "Total infak Rani selama $12$ bulan adalah ...."
+          "Tim desain motif karawo Gorontalo membuat motif dari parabola $f(x) = x^2 - 4x + 5$, lalu mencerminkannya terhadap sumbu $X$.",
+          "Koordinat titik puncak bayangan parabola tersebut adalah ...."
         ),
         options: [
-          { key: "A", text: "$\\text{Rp}450.000,00$" },
-          { key: "B", text: "$\\text{Rp}480.000,00$" },
-          { key: "C", text: "$\\text{Rp}540.000,00$" },
-          { key: "D", text: "$\\text{Rp}780.000,00$" },
-          { key: "E", text: "$\\text{Rp}900.000,00$" }
+          { key: "A", text: "$(-2, 1)$" },
+          { key: "B", text: "$(2, -1)$" },
+          { key: "C", text: "$(-2, -1)$" },
+          { key: "D", text: "$(1, 2)$" },
+          { key: "E", text: "$(-1, 2)$" }
         ],
-        answer: "A"
+        answer: "B"
       },
       {
         id: "MTK12-05",
         type: "pg",
         question: formatStimulus(
-          "Pak Hamzah, nelayan di Gorontalo, menabung untuk membeli hewan kurban dengan target $\\text{Rp}5.000.000,00$. Ia menabung $\\text{Rp}100.000,00$ pada bulan pertama dan menambah $\\text{Rp}25.000,00$ setiap bulan berikutnya.",
-          "Target tabungan tersebut pertama kali tercapai atau terlampaui pada bulan ke- ...."
+          "Mengingat tidak ada ketidakseimbangan pada ciptaan Allah (QS. Al-Mulk: 3), seorang arsitek membuat maket kubah masjid dari model $f(x) = -x^2 + 4$ dengan dilatasi vertikal faktor skala $\\frac{1}{2}$ agar proporsinya terjaga.",
+          "Persamaan fungsi untuk maket kubah tersebut adalah ...."
         ),
         options: [
-          { key: "A", text: "$14$" },
-          { key: "B", text: "$15$" },
-          { key: "C", text: "$16$" },
-          { key: "D", text: "$17$" },
-          { key: "E", text: "$18$" }
+          { key: "A", text: "$y = -2x^2 + 8$" },
+          { key: "B", text: "$y = -x^2 + 2$" },
+          { key: "C", text: "$y = -\\frac{1}{2}x^2 + 4$" },
+          { key: "D", text: "$y = -\\frac{1}{2}x^2 + 2$" },
+          { key: "E", text: "$y = -x^2 + 4$" }
         ],
         answer: "D"
       },
@@ -614,15 +615,15 @@
         id: "MTK12-06",
         type: "pg",
         question: formatStimulus(
-          "QS. Al-Baqarah: 261 mengumpamakan infak seperti sebutir biji yang tumbuh berlipat ganda. Sebuah program wakaf produktif memodelkan hal tersebut: dana awal $\\text{Rp}100.000,00$ tumbuh $3$ kali lipat setiap tahun ($\\text{Rp}100.000$, $\\text{Rp}300.000$, $\\text{Rp}900.000$, $\\dots$).",
-          "Nilai dana pada tahun ke-$6$ adalah ...."
+          "Pada dilatasi horizontal dengan faktor skala $k$, fungsi $y = f(x)$ menjadi $y = f(k \\cdot x)$. Sebuah desain logo dimodelkan dengan $f(x) = x^2 + 2x$, lalu mengalami dilatasi horizontal dengan faktor skala $2$.",
+          "Persamaan fungsi hasil dilatasi tersebut adalah ...."
         ),
         options: [
-          { key: "A", text: "$\\text{Rp}8.100.000,00$" },
-          { key: "B", text: "$\\text{Rp}24.300.000,00$" },
-          { key: "C", text: "$\\text{Rp}72.900.000,00$" },
-          { key: "D", text: "$\\text{Rp}218.700.000,00$" },
-          { key: "E", text: "$\\text{Rp}656.100.000,00$" }
+          { key: "A", text: "$y = 2x^2 + 4x$" },
+          { key: "B", text: "$y = 4x^2 + 4x$" },
+          { key: "C", text: "$y = 4x^2 + 2x$" },
+          { key: "D", text: "$y = \\frac{x^2}{4} + x$" },
+          { key: "E", text: "$y = 2x^2 + 2x$" }
         ],
         answer: "B"
       },
@@ -630,95 +631,95 @@
         id: "MTK12-07",
         type: "pg",
         question: formatStimulus(
-          "Sebuah usaha kain karawo di Gorontalo memiliki modal yang bertambah dengan rasio tetap setiap tahun. Modal tahun ke-$2$ sebesar $\\text{Rp}1.500.000,00$ dan modal tahun ke-$4$ sebesar $\\text{Rp}6.000.000,00$ (rasio bernilai positif).",
-          "Modal usaha pada tahun ke-$6$ adalah ...."
+          "Allah berfirman bahwa matahari dan bulan masing-masing beredar pada garis edarnya (QS. Yasin: 40). Dalam pelajaran rotasi, titik $A(4, -1)$ diputar $90^\\circ$ searah jarum jam dengan pusat $(0, 0)$ menurut aturan $(x, y) \\rightarrow (y, -x)$.",
+          "Koordinat bayangan titik $A$ adalah ...."
         ),
         options: [
-          { key: "A", text: "$\\text{Rp}12.000.000,00$" },
-          { key: "B", text: "$\\text{Rp}24.000.000,00$" },
-          { key: "C", text: "$\\text{Rp}36.000.000,00$" },
-          { key: "D", text: "$\\text{Rp}48.000.000,00$" },
-          { key: "E", text: "$\\text{Rp}96.000.000,00$" }
+          { key: "A", text: "$(-1, -4)$" },
+          { key: "B", text: "$(-4, -1)$" },
+          { key: "C", text: "$(-4, 1)$" },
+          { key: "D", text: "$(4, 1)$" },
+          { key: "E", text: "$(-1, 4)$" }
         ],
-        answer: "B"
+        answer: "A"
       },
       {
         id: "MTK12-08",
         type: "pg",
         question: formatStimulus(
-          "Sebuah bola dijatuhkan dari ketinggian $10\\text{ m}$. Setiap kali memantul, bola mencapai ketinggian $\\frac{3}{4}$ dari ketinggian pantulan sebelumnya.",
-          "Panjang seluruh lintasan bola sampai berhenti adalah ...."
+          "Sebuah garis lurus pada desain ornamen dinyatakan dengan $y = 3x - 2$. Garis tersebut dirotasi $180^\\circ$ terhadap titik asal $(0, 0)$ menurut aturan $(x, y) \\rightarrow (-x, -y)$.",
+          "Persamaan garis bayangannya adalah ...."
         ),
         options: [
-          { key: "A", text: "$40\\text{ m}$" },
-          { key: "B", text: "$50\\text{ m}$" },
-          { key: "C", text: "$60\\text{ m}$" },
-          { key: "D", text: "$70\\text{ m}$" },
-          { key: "E", text: "$100\\text{ m}$" }
+          { key: "A", text: "$y = -3x + 2$" },
+          { key: "B", text: "$y = -3x - 2$" },
+          { key: "C", text: "$y = 3x - 2$" },
+          { key: "D", text: "$y = -\\frac{x}{3} + 2$" },
+          { key: "E", text: "$y = 3x + 2$" }
         ],
-        answer: "D"
+        answer: "E"
       },
       {
         id: "MTK12-09",
         type: "pg",
         question: formatStimulus(
-          "Koperasi sekolah menawarkan simulasi investasi halal berbasis bagi hasil: modal $\\text{Rp}5.000.000,00$ tumbuh menjadi $1,1$ kali lipat setiap tahun, sejalan dengan prinsip mengelola harta secara baik dan terhindar dari riba. Diketahui $1,1^5 = 1,61051$.",
-          "Total akumulasi nilai modal dari tahun ke-$1$ sampai tahun ke-$5$ adalah ...."
+          "Dari rumah ke masjid, seorang siswa dapat melewati sekolah: ada $3$ jalan dari rumah ke sekolah dan $2$ jalan dari sekolah ke masjid. Selain itu, tersedia $4$ jalan langsung dari rumah ke masjid tanpa melewati sekolah.",
+          "Banyaknya cara pergi dari rumah ke masjid adalah ...."
         ),
         options: [
-          { key: "A", text: "$\\text{Rp}7.320.500,00$" },
-          { key: "B", text: "$\\text{Rp}23.205.000,00$" },
-          { key: "C", text: "$\\text{Rp}25.000.000,00$" },
-          { key: "D", text: "$\\text{Rp}27.500.000,00$" },
-          { key: "E", text: "$\\text{Rp}30.525.500,00$" }
+          { key: "A", text: "$9$" },
+          { key: "B", text: "$6$" },
+          { key: "C", text: "$10$" },
+          { key: "D", text: "$18$" },
+          { key: "E", text: "$24$" }
         ],
-        answer: "E"
+        answer: "C"
       },
       {
         id: "MTK12-10",
         type: "pg",
         question: formatStimulus(
-          "Dalam praktikum Science Club, jumlah bakteri tiap periode membentuk barisan geometri. Pada periode ke-$3$ terdapat $12$ sel dan pada periode ke-$6$ terdapat $96$ sel.",
-          "Jumlah seluruh sel dari periode ke-$1$ sampai periode ke-$8$ adalah ...."
+          "Jabatan di Rohis adalah amanah yang dipilih secara musyawarah. Dari $6$ calon pengurus akan dipilih seorang Ketua, seorang Sekretaris, dan seorang Bendahara.",
+          "Banyaknya susunan pengurus yang mungkin adalah ...."
         ),
         options: [
-          { key: "A", text: "$381$ sel" },
-          { key: "B", text: "$510$ sel" },
-          { key: "C", text: "$765$ sel" },
-          { key: "D", text: "$768$ sel" },
-          { key: "E", text: "$1.530$ sel" }
+          { key: "A", text: "$20$" },
+          { key: "B", text: "$90$" },
+          { key: "C", text: "$100$" },
+          { key: "D", text: "$120$" },
+          { key: "E", text: "$216$" }
         ],
-        answer: "C"
+        answer: "D"
       },
       {
         id: "MTK12-11",
         type: "pg",
         question: formatStimulus(
-          "Sebuah ayunan bergerak dan berhenti perlahan. Panjang lintasan ayunan pertama $12\\text{ cm}$ dan setiap ayunan berikutnya panjangnya $\\frac{2}{3}$ dari ayunan sebelumnya.",
-          "Jumlah seluruh panjang lintasan ayunan sampai berhenti adalah ...."
+          "Nomor peserta lomba terdiri atas $3$ angka berbeda yang disusun dari angka $2, 3, 4, 5, 6, 7$, dan nomor tersebut harus berupa bilangan ganjil.",
+          "Banyaknya nomor peserta yang dapat dibentuk adalah ...."
         ),
         options: [
-          { key: "A", text: "$18\\text{ cm}$" },
-          { key: "B", text: "$24\\text{ cm}$" },
-          { key: "C", text: "$27\\text{ cm}$" },
-          { key: "D", text: "$30\\text{ cm}$" },
-          { key: "E", text: "$36\\text{ cm}$" }
+          { key: "A", text: "$30$" },
+          { key: "B", text: "$60$" },
+          { key: "C", text: "$75$" },
+          { key: "D", text: "$120$" },
+          { key: "E", text: "$180$" }
         ],
-        answer: "E"
+        answer: "B"
       },
       {
         id: "MTK12-12",
         type: "pg",
         question: formatStimulus(
-          "QS. Al-Mulk: 3 menyebut penciptaan langit berlapis-lapis dan teratur, yang dapat dianalogikan dengan proses bertahap: hasil satu tahap menjadi masukan tahap berikutnya. Diketahui $f(x) = 2x - 5$ dan $g(x) = x^2 + 1$.",
-          "Nilai $(f \\circ g)(3)$ adalah ...."
+          "Panitia lomba cerdas cermat membuat kode dengan menyusun semua huruf pada kata <strong>ZAKAT</strong>.",
+          "Banyaknya kode berbeda yang dapat dibentuk adalah ...."
         ),
         options: [
-          { key: "A", text: "$15$" },
-          { key: "B", text: "$2$" },
-          { key: "C", text: "$10$" },
-          { key: "D", text: "$20$" },
-          { key: "E", text: "$31$" }
+          { key: "A", text: "$60$" },
+          { key: "B", text: "$120$" },
+          { key: "C", text: "$24$" },
+          { key: "D", text: "$30$" },
+          { key: "E", text: "$10$" }
         ],
         answer: "A"
       },
@@ -726,31 +727,31 @@
         id: "MTK12-13",
         type: "pg",
         question: formatStimulus(
-          "Dua tahap pengolahan data di praktikum Science Club dimodelkan dengan fungsi $g(x)$ (tahap pertama) dan $f(x) = 2x + 1$ (tahap kedua). Hasil gabungan kedua tahap dinyatakan oleh $(f \\circ g)(x) = 6x + 7$.",
-          "Aturan fungsi $g(x)$ adalah ...."
+          "Enam siswa mengikuti halaqah dan duduk melingkar untuk bermusyawarah. Allah memuji orang-orang yang urusannya diputuskan dengan musyawarah di antara mereka (QS. Asy-Syura: 38).",
+          "Banyaknya susunan duduk melingkar yang berbeda adalah ...."
         ),
         options: [
-          { key: "A", text: "$3x + 3$" },
-          { key: "B", text: "$3x + 6$" },
-          { key: "C", text: "$6x + 6$" },
-          { key: "D", text: "$3x + 7$" },
-          { key: "E", text: "$12x + 8$" }
+          { key: "A", text: "$24$" },
+          { key: "B", text: "$60$" },
+          { key: "C", text: "$360$" },
+          { key: "D", text: "$720$" },
+          { key: "E", text: "$120$" }
         ],
-        answer: "A"
+        answer: "E"
       },
       {
         id: "MTK12-14",
         type: "pg",
         question: formatStimulus(
-          "Sensor sederhana buatan Science Club menggunakan dua fungsi: $f(x) = \\sqrt{x - 1}$ dan $g(x) = 2x - 7$.",
-          "Agar fungsi gabungan $(f \\circ g)(x)$ terdefinisi, nilai $x$ harus memenuhi ...."
+          "Dalam lomba cerdas cermat yang diikuti $n$ peserta, akan ditentukan Juara $1$ dan Juara $2$. Banyaknya susunan juara yang mungkin adalah $30$.",
+          "Nilai $n$ adalah ...."
         ),
         options: [
-          { key: "A", text: "$x \\ge 1$" },
-          { key: "B", text: "$x \\ge \\frac{7}{2}$" },
-          { key: "C", text: "$x \\ge 4$" },
-          { key: "D", text: "$x \\ge 7$" },
-          { key: "E", text: "$x \\ge 8$" }
+          { key: "A", text: "$4$" },
+          { key: "B", text: "$5$" },
+          { key: "C", text: "$6$" },
+          { key: "D", text: "$15$" },
+          { key: "E", text: "$30$" }
         ],
         answer: "C"
       },
@@ -758,15 +759,15 @@
         id: "MTK12-15",
         type: "pg",
         question: formatStimulus(
-          "Perahu motor nelayan melaju $54\\text{ km/jam}$. Kecepatan dikonversi dua tahap: $g(v) = \\frac{v}{3,6}$ ($\\text{km/jam}$ menjadi $\\text{m/detik}$), lalu $f(x) = 60x$ ($\\text{m/detik}$ menjadi $\\text{m/menit}$).",
-          "Kecepatan perahu dalam $\\text{m/menit}$, dihitung dengan $(f \\circ g)(v)$, adalah ...."
+          "Empat siswa bernama $A, B, C,$ dan $D$ berfoto berjajar dalam satu baris. Siswa $A$ dan $B$ harus selalu berdampingan.",
+          "Banyaknya susunan foto yang mungkin adalah ...."
         ),
         options: [
-          { key: "A", text: "$15\\text{ m/menit}$" },
-          { key: "B", text: "$54\\text{ m/menit}$" },
-          { key: "C", text: "$90\\text{ m/menit}$" },
-          { key: "D", text: "$900\\text{ m/menit}$" },
-          { key: "E", text: "$3.240\\text{ m/menit}$" }
+          { key: "A", text: "$6$" },
+          { key: "B", text: "$8$" },
+          { key: "C", text: "$10$" },
+          { key: "D", text: "$12$" },
+          { key: "E", text: "$24$" }
         ],
         answer: "D"
       },
@@ -776,81 +777,81 @@
         id: "MTK12-16",
         type: "pgk",
         question: formatStimulus(
-          "Pak Ahmad bersedekah setiap Jumat dengan nominal yang bertambah tetap: Jumat ke-$1$ $\\text{Rp}7.000$, ke-$2$ $\\text{Rp}11.000$, ke-$3$ $\\text{Rp}15.000$, dan seterusnya.",
-          "Pilih <strong>3 pernyataan</strong> yang benar!"
+          "Siswa menyelidiki hasil rotasi $90^\\circ$ searah jarum jam (pusat $(0, 0)$, aturan $(x, y) \\rightarrow (y, -x)$) terhadap grafik $y = 2x$ dan $y = x^2$.",
+          "Pilih <strong>2 pernyataan</strong> yang benar!"
         ),
         options: [
-          { key: "A", text: "Suku ke-$n$ barisan sedekah adalah $U_n = 4n + 7$" },
-          { key: "B", text: "Beda barisan sedekah tersebut adalah $\\text{Rp}4.000$" },
-          { key: "C", text: "Sedekah pada Jumat ke-$10$ adalah $\\text{Rp}43.000$" },
-          { key: "D", text: "Sedekah pada Jumat ke-$8$ adalah $\\text{Rp}36.000$" },
-          { key: "E", text: "Total sedekah selama $10$ Jumat adalah $\\text{Rp}250.000$" }
+          { key: "A", text: "Bayangan $y = 2x$ berupa garis $y = -\\frac{1}{2}x$ yang masih merupakan fungsi" },
+          { key: "B", text: "Bayangan $y = x^2$ berupa parabola membuka ke samping sehingga bukan fungsi" },
+          { key: "C", text: "Bayangan $y = x^2$ tetap berupa fungsi sebab bentuk parabolanya tidak berubah" },
+          { key: "D", text: "Bayangan $y = 2x$ memotong garis vertikal tertentu di dua titik berbeda" },
+          { key: "E", text: "Rotasi $90^\\circ$ selalu menghasilkan fungsi dari setiap fungsi yang diputar" }
         ],
-        answer: ["B", "C", "E"]
+        answer: ["A", "B"]
       },
       {
         id: "MTK12-17",
         type: "pgk",
         question: formatStimulus(
-          "Sebuah yayasan mengelola dana wakaf produktif yang tumbuh geometri: tahun ke-$1$ $\\text{Rp}2$ juta, tahun ke-$2$ $\\text{Rp}6$ juta, tahun ke-$3$ $\\text{Rp}18$ juta, dan seterusnya. Dana ini dikelola dengan amanah sebagai bentuk keberkahan harta.",
-          "Pilih <strong>2 pernyataan</strong> yang benar!"
+          "Seorang perancang motif mengikuti keteraturan ciptaan Allah (QS. Al-Mulk: 3): tidak ada ketidakseimbangan, sehingga setiap transformasi dikerjakan sesuai aturan dan urutannya.",
+          "Pilih <strong>3 pasangan transformasi</strong> yang hasil akhirnya tetap sama jika urutannya dibalik!"
         ),
         options: [
-          { key: "A", text: "Selisih dana antartahun selalu tetap" },
-          { key: "B", text: "Total dana tahun ke-$1$ sampai ke-$5$ adalah $\\text{Rp}122$ juta" },
-          { key: "C", text: "Rasio pertumbuhan dana adalah $3$" },
-          { key: "D", text: "Dana tahun ke-$4$ adalah $\\text{Rp}108$ juta" },
-          { key: "E", text: "Dana tahun ke-$6$ adalah $\\text{Rp}486$ juta" }
+          { key: "A", text: "Refleksi terhadap sumbu $X$ dan translasi horizontal" },
+          { key: "B", text: "Refleksi terhadap sumbu $Y$ dan translasi vertikal" },
+          { key: "C", text: "Translasi vertikal dan refleksi terhadap sumbu $X$" },
+          { key: "D", text: "Dua translasi yang dikerjakan secara berurutan" },
+          { key: "E", text: "Translasi vertikal dan dilatasi vertikal dengan faktor $k$" }
         ],
-        answer: ["C", "E"]
+        answer: ["A", "B", "D"]
       },
       {
         id: "MTK12-18",
         type: "pgk",
         question: formatStimulus(
-          "Tim Science Club mencatat lima deret hasil pengamatan:<br/>(1) $5 + 10 + 20 + \\dots$<br/>(2) $18 + 6 + 2 + \\dots$<br/>(3) $1 + 1 + 1 + \\dots$<br/>(4) $8 - 4 + 2 - 1 + \\dots$<br/>(5) $100 + 120 + 144 + \\dots$",
-          "Pilih <strong>2 deret</strong> yang memiliki jumlah tak hingga (konvergen)!"
+          "Fungsi $f(x) = x^2 - 4x + 3$ memiliki akar $x = 1$ dan $x = 3$ serta memotong sumbu $Y$ di $(0, 3)$. Fungsi ini mengalami dilatasi vertikal dengan faktor skala $2$.",
+          "Pilih <strong>3 pernyataan</strong> yang benar!"
         ),
         options: [
-          { key: "A", text: "Deret (1)" },
-          { key: "B", text: "Deret (2)" },
-          { key: "C", text: "Deret (3)" },
-          { key: "D", text: "Deret (4)" },
-          { key: "E", text: "Deret (5)" }
+          { key: "A", text: "Titik potong sumbu $Y$ bayangan menjadi $(0, 6)$" },
+          { key: "B", text: "Titik potong sumbu $Y$ bayangan tetap di $(0, 3)$" },
+          { key: "C", text: "Titik potong sumbu $X$ bayangan tetap di $x = 1$ dan $x = 3$" },
+          { key: "D", text: "Titik potong sumbu $X$ bayangan menjadi $x = 2$ dan $x = 6$" },
+          { key: "E", text: "Persamaan bayangannya adalah $y = 2x^2 - 8x + 6$" }
         ],
-        answer: ["B", "D"]
+        answer: ["A", "C", "E"]
       },
       {
         id: "MTK12-19",
         type: "pgk",
         question: formatStimulus(
-          "QS. Al-Mulk: 3 menunjukkan keteraturan sebab-akibat bertingkat, seperti ikhtiar yang hasilnya diolah lagi pada tahap berikutnya. Hal ini dimodelkan dengan $g(x) = 3x$ dan $f(x) = x + 2$.",
-          "Pilih <strong>3 pernyataan</strong> yang benar!"
+          "Panitia zakat fitrah sekolah terdiri atas $5$ petugas yang dipilih secara amanah.",
+          "Pilih <strong>2 pernyataan</strong> yang benar!"
         ),
         options: [
-          { key: "A", text: "$(f \\circ g)(x) = 3x + 2$" },
-          { key: "B", text: "$(f \\circ g)(x) = (g \\circ f)(x)$" },
-          { key: "C", text: "$(g \\circ f)(x) = 3x + 6$" },
-          { key: "D", text: "$(g \\circ f)(1) = 11$" },
-          { key: "E", text: "$(f \\circ g)(2) = 8$" }
+          { key: "A", text: "Memilih Koordinator dan Bendahara dari $5$ petugas ada $20$ cara" },
+          { key: "B", text: "Menyusun $5$ petugas berjajar pada $5$ kursi dapat dilakukan dengan $25$ cara" },
+          { key: "C", text: "Menyusun $5$ petugas berjajar pada $5$ kursi ada $120$ cara" },
+          { key: "D", text: "Menyusun $5$ petugas duduk melingkar mengelilingi meja dapat dilakukan dengan $120$ cara" },
+          { key: "E", text: "Nilai $0!$ sama dengan $0$ sehingga tidak dipakai dalam perhitungan" }
         ],
-        answer: ["A", "C", "E"]
+        answer: ["A", "C"]
       },
       {
         id: "MTK12-20",
         type: "pgk",
         question: formatStimulus(
-          "Di laboratorium kimia, massa $\\text{CO}_2$ dihitung dua tahap: $g(n) = 44n$ (mol menjadi gram), lalu $f(m) = \\frac{m}{1000}$ (gram menjadi kilogram).",
-          "Pilih <strong>2 pernyataan</strong> yang benar!"
+          "Para santri tahfiz menghitung dengan teliti (<em>itqan</em>) beberapa nilai dalam latihan faktorial dan permutasi.",
+          "Pilih <strong>3 pernyataan</strong> yang benar!"
         ),
         options: [
-          { key: "A", text: "$(f \\circ g)(n) = 44.000n$" },
-          { key: "B", text: "$(f \\circ g)(n) = 0,044n$" },
-          { key: "C", text: "$25\\text{ mol CO}_2$ setara dengan $1,1\\text{ kg}$" },
-          { key: "D", text: "Pada $f(g(n))$, fungsi $f$ dikerjakan lebih dulu daripada $g$" },
-          { key: "E", text: "$(f \\circ g)(2) = 88\\text{ kg}$" }
+          { key: "A", text: "Nilai $4!$ adalah $24$" },
+          { key: "B", text: "Nilai $P(5, 2)$ adalah $20$" },
+          { key: "C", text: "Nilai $0!$ adalah $1$" },
+          { key: "D", text: "Nilai $\\frac{6!}{4!}$ adalah $15$" },
+          { key: "E", text: "Permutasi siklis $4$ unsur adalah $4!$" }
         ],
-        answer: ["B", "C"]
+        answer: ["A", "B", "C"]
       },
 
       // ==================== BAGIAN C: BENAR / SALAH (21–25) ====================
@@ -858,13 +859,13 @@
         id: "MTK12-21",
         type: "bs",
         question: formatStimulus(
-          "Fadhil membaca Al-Qur'an secara istiqamah: hari ke-$1$ membaca $4$ halaman, dan setiap hari menambah $2$ halaman dari hari sebelumnya.",
+          "Pada kaligrafi cermin (<em>muthanna</em>), bagian kiri pola dimodelkan $f(x) = x^2 + 4x$, lalu dicerminkan untuk membentuk bagian kanan. Allah meletakkan neraca keseimbangan (QS. Ar-Rahman: 7–8).",
           "Tentukan <strong>Benar</strong> atau <strong>Salah</strong> setiap pernyataan berikut!"
         ),
         statements: [
-          "Banyak halaman per hari membentuk barisan aritmetika dengan beda $2$",
-          "Pada hari ke-$10$ Fadhil membaca $24$ halaman",
-          "Total halaman yang dibaca selama $10$ hari adalah $130$ halaman"
+          "Pencerminan terhadap sumbu $Y$ menghasilkan $y = x^2 - 4x$",
+          "Pencerminan terhadap sumbu $X$ menghasilkan $y = x^2 - 4x$",
+          "Titik dan bayangannya berjarak sama dari cermin, sehingga mencerminkan keseimbangan (<em>mizan</em>)"
         ],
         answer: ["B", "S", "B"]
       },
@@ -872,57 +873,57 @@
         id: "MTK12-22",
         type: "bs",
         question: formatStimulus(
-          "Aula pertemuan di pesisir Gorontalo menata kursi: baris ke-$1$ berisi $12$ kursi, dan setiap baris berikutnya bertambah $3$ kursi. Aula memiliki $15$ baris.",
+          "Garis $f(x) = 2x + 1$ dikenai beberapa transformasi secara terpisah.",
           "Tentukan <strong>Benar</strong> atau <strong>Salah</strong> setiap pernyataan berikut!"
         ),
         statements: [
-          "Banyak kursi pada baris ke-$15$ adalah $57$",
-          "Total kursi di aula adalah $495$",
-          "Banyak kursi tiap baris membentuk barisan geometri dengan rasio $3$"
+          "Translasi $3$ satuan ke kiri menghasilkan $y = 2x - 5$",
+          "Dilatasi vertikal dengan faktor skala $3$ menghasilkan $y = 6x + 3$",
+          "Dilatasi horizontal dengan faktor skala $2$ ($y = f(2x)$) menghasilkan $y = 4x + 1$"
         ],
-        answer: ["S", "B", "S"]
+        answer: ["S", "B", "B"]
       },
       {
         id: "MTK12-23",
         type: "bs",
         question: formatStimulus(
-          "Sesuai semangat QS. Al-Baqarah: 261 tentang keberkahan yang berlipat, koperasi siswa membuat simulasi bagi hasil syariah: modal $\\text{Rp}1.000.000,00$ menjadi $1,1$ kali lipat setiap tahun.",
+          "Seorang perancang motif mengikuti keteraturan ciptaan Allah (QS. Al-Mulk: 3). Fungsi $f(x) = x^2$ dikenai dua transformasi: (i) dilatasi vertikal faktor skala $2$ dan (ii) translasi $3$ satuan ke atas.",
           "Tentukan <strong>Benar</strong> atau <strong>Salah</strong> setiap pernyataan berikut!"
         ),
         statements: [
-          "Modal pada tahun ke-$3$ adalah $\\text{Rp}1.200.000,00$",
-          "Total akumulasi modal tahun ke-$1$ sampai ke-$3$ adalah $\\text{Rp}3.310.000,00$",
-          "Rasio pertumbuhan modal adalah $1,1$"
+          "Urutan (i) lalu (ii) menghasilkan $y = 2x^2 + 3$",
+          "Urutan (ii) lalu (i) menghasilkan $y = 2x^2 + 6$",
+          "Karena hasil kedua urutan tersebut sama, urutan transformasi tidak perlu diperhatikan"
         ],
-        answer: ["S", "B", "B"]
+        answer: ["B", "B", "S"]
       },
       {
         id: "MTK12-24",
         type: "bs",
         question: formatStimulus(
-          "Sebagai wujud ta'awun (tolong-menolong), seorang donatur menyalurkan bantuan bulan ke-$1$ sebesar $\\text{Rp}20$ juta. Karena penerima semakin mandiri, bantuan tiap bulan berikutnya setengah dari bulan sebelumnya.",
+          "Dalam latihan kaidah pencacahan, siswa menilai beberapa hasil perhitungan.",
           "Tentukan <strong>Benar</strong> atau <strong>Salah</strong> setiap pernyataan berikut!"
         ),
         statements: [
-          "Rasio deret bantuan tersebut adalah $\\frac{1}{2}$",
-          "Jumlah seluruh bantuan sampai tak hingga adalah $\\text{Rp}60$ juta",
-          "Total bantuan bulan ke-$1$ sampai ke-$3$ adalah $\\text{Rp}40$ juta"
+          "Banyaknya susunan $4$ siswa pada $4$ kursi berjajar adalah $16$",
+          "Nilai $P(5, 2)$ adalah $10$",
+          "Banyaknya susunan huruf berbeda dari kata <strong>MATA</strong> adalah $12$"
         ],
-        answer: ["B", "S", "S"]
+        answer: ["S", "S", "B"]
       },
       {
         id: "MTK12-25",
         type: "bs",
         question: formatStimulus(
-          "Dengan keyakinan pada keteraturan sebab-akibat (QS. Al-Mulk: 3), Zaki menghitung skor lomba dua tahap: $g(x) = 2x$ (skor dari $x$ jam latihan) dan $f(x) = x - 5$ (pengurangan penalti).",
+          "Rohis mengadakan buka puasa bersama untuk mempererat ukhuwah. Lima pengurus duduk melingkar mengelilingi satu meja.",
           "Tentukan <strong>Benar</strong> atau <strong>Salah</strong> setiap pernyataan berikut!"
         ),
         statements: [
-          "$(f \\circ g)(x) = 2x - 5$",
-          "$(g \\circ f)(x) = 2x - 5$",
-          "$(f \\circ g)(4) = 3$"
+          "Banyaknya susunan duduk melingkar yang berbeda adalah $24$",
+          "Jika kelima pengurus duduk berjajar pada $5$ kursi, banyaknya susunan adalah $24$",
+          "Permutasi siklis dari $n$ unsur dinyatakan dengan $n!$"
         ],
-        answer: ["B", "S", "B"]
+        answer: ["B", "S", "S"]
       }
     ];
 
@@ -1047,7 +1048,7 @@
       appState.subjects.forEach((subj) => {
         const opt = document.createElement("option");
         opt.value = subj;
-        opt.textContent = subj;
+        opt.textContent = subj === "Matematika" ? "Matematika (Wajib)" : subj;
         opt.selected = true;
         select.appendChild(opt);
       });
@@ -1239,7 +1240,8 @@
       document.getElementById("view-receipt").classList.add("hidden");
       document.getElementById("view-exam").classList.remove("hidden");
 
-      document.getElementById("exam-header-subject").textContent = `${appState.selectedSubject} (Kelas XII)`;
+      const displaySubj = appState.selectedSubject === "Matematika" ? "Matematika (Wajib)" : appState.selectedSubject;
+      document.getElementById("exam-header-subject").textContent = `${displaySubj} — Kelas XII`;
       document.getElementById("exam-header-student").textContent = appState.selectedStudent;
       document.getElementById("q-total-number").textContent = appState.questions.length;
 
@@ -1840,9 +1842,10 @@
       document.getElementById("view-receipt").classList.remove("hidden");
 
       const randomCode = Math.floor(1000 + Math.random() * 9000);
+      const displaySubj = appState.selectedSubject === "Matematika" ? "Matematika (Wajib)" : appState.selectedSubject;
       document.getElementById("receipt-id").textContent = `#ASAS-MTK12-${randomCode}`;
       document.getElementById("receipt-student").textContent = appState.selectedStudent;
-      document.getElementById("receipt-subject").textContent = `${appState.selectedSubject} (Kelas XII)`;
+      document.getElementById("receipt-subject").textContent = `${displaySubj} (Kelas XII)`;
       document.getElementById("receipt-time").textContent = timestamp;
       document.getElementById("receipt-duration").textContent = durationText;
     }

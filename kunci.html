@@ -1,0 +1,1407 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kunci Jawaban & Pembahasan ASAS Matematika Kelas XII - SMAIT Al Ishlah Gorontalo</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- MathJax v3 Configuration & CDN untuk rendering notasi matematika -->
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        processEscapes: true
+      },
+      options: {
+        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+      }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            brand: {
+              50: '#ecfdf5',
+              100: '#d1fae5',
+              500: '#10b981',
+              600: '#059669',
+              700: '#047857',
+              800: '#065f46',
+              900: '#064e3b',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background-color: white !important;
+      }
+      .print-break-inside-avoid {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col">
+
+  <!-- =====================================================================
+       STICKY HEADER IDENTITAS & KONTROL CEPAT
+  ====================================================================== -->
+  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 sm:h-18 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <img
+          src="https://iili.io/Ce8iqts.png"
+          alt="Logo SMAIT Al Ishlah Gorontalo"
+          class="w-9 h-9 sm:w-10 sm:h-10 rounded-lg object-contain border border-slate-100 bg-white p-0.5 shrink-0"
+          onerror="this.onerror=null; this.src='https://placehold.co/80x80/047857/ffffff?text=AI';"
+        />
+        <div class="min-w-0">
+          <h1 class="text-sm sm:text-base font-extrabold text-slate-900 truncate">
+            Kunci Jawaban & Pembahasan ASAS • Matematika (Wajib) XII
+          </h1>
+          <p class="text-[11px] sm:text-xs text-slate-500 truncate">
+            SMA Islam Terpadu Al Ishlah Gorontalo • Transformasi Fungsi & Kombinatorika
+          </p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <button
+          type="button"
+          id="btn-toggle-all"
+          class="px-3 py-2 rounded-xl bg-brand-50 hover:bg-brand-100 text-brand-700 border border-brand-200 font-semibold text-xs transition flex items-center gap-1.5"
+        >
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+          </svg>
+          <span id="toggle-all-text" class="hidden sm:inline">Sembunyikan Pembahasan</span>
+          <span id="toggle-all-text-mobile" class="sm:hidden">Sembunyikan</span>
+        </button>
+
+        <button
+          type="button"
+          id="btn-open-drawer"
+          class="lg:hidden px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-200 font-bold text-xs transition flex items-center gap-1.5"
+          aria-label="Buka Menu Navigasi Nomor & Rekap"
+        >
+          <svg class="w-4 h-4 text-brand-700 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
+          </svg>
+          <span>Nomor & Kunci</span>
+        </button>
+
+        <button
+          type="button"
+          onclick="window.print()"
+          class="hidden sm:flex px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-900 text-white font-semibold text-xs transition items-center gap-1.5 shadow-sm"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+          </svg>
+          <span>Cetak / PDF</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       BANNER INFORMASI & PEDOMAN PENSKORAN
+  ====================================================================== -->
+  <section class="bg-gradient-to-br from-brand-800 via-brand-700 to-emerald-600 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-8 sm:py-10">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+        <div class="space-y-2 max-w-2xl">
+          <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-white/15 text-emerald-50 backdrop-blur-sm">
+            DOKUMEN PEMBAHASAN GURU & EVALUASI MANDIRI
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">
+            Asesmen Sumatif Akhir Semester (ASAS)
+          </h2>
+          <p class="text-sm text-emerald-100 leading-relaxed">
+            Pembahasan langkah demi langkah untuk <strong>25 Butir Soal Matematika (Wajib) Fase F / Kelas XII</strong> mencakup materi <strong>Transformasi Fungsi</strong> (14 soal) dan <strong>Kombinatorika</strong> (11 soal) beserta integrasi nilai-nilai keislaman.
+          </p>
+        </div>
+
+        <!-- Ringkasan Penskoran -->
+        <div class="grid grid-cols-3 gap-2.5 sm:gap-3 shrink-0">
+          <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-3.5 text-center">
+            <p class="text-[11px] text-emerald-100 font-medium">Pilihan Ganda (15)</p>
+            <p class="text-lg sm:text-xl font-extrabold mt-0.5">45 Poin</p>
+            <p class="text-[10px] text-emerald-200 mt-0.5">@ 3 poin / soal</p>
+          </div>
+          <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-3.5 text-center">
+            <p class="text-[11px] text-emerald-100 font-medium">PG Kompleks (5)</p>
+            <p class="text-lg sm:text-xl font-extrabold mt-0.5">30 Poin</p>
+            <p class="text-[10px] text-emerald-200 mt-0.5">@ 6 / 3 / 0 poin</p>
+          </div>
+          <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-3.5 text-center">
+            <p class="text-[11px] text-emerald-100 font-medium">Benar / Salah (5)</p>
+            <p class="text-lg sm:text-xl font-extrabold mt-0.5">25 Poin</p>
+            <p class="text-[10px] text-emerald-200 mt-0.5">@ 5 / 3 / 0 poin</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       KONTEN UTAMA: FILTER, DAFTAR SOAL & NAVIGASI NOMOR
+  ====================================================================== -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+    <!-- Kolom Kiri: Filter + Daftar Soal & Pembahasan -->
+    <div class="lg:col-span-8 space-y-5">
+
+      <!-- Bilah Filter & Pencarian -->
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200/80 p-4 space-y-3 no-print">
+        <div class="flex flex-col sm:flex-row gap-3">
+          <!-- Input Cari -->
+          <div class="relative flex-1">
+            <input
+              type="text"
+              id="search-input"
+              placeholder="Cari kata kunci soal, rumus, atau nomor (misal: rotasi, siklis, ZAKAT)..."
+              class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500"
+            />
+            <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+          </div>
+
+          <!-- Filter Materi -->
+          <select
+            id="filter-topic"
+            class="px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-brand-500"
+          >
+            <option value="ALL">Semua Materi (25 Soal)</option>
+            <option value="TF">Transformasi Fungsi (14 Soal)</option>
+            <option value="KB">Kombinatorika (11 Soal)</option>
+          </select>
+        </div>
+
+        <!-- Filter Tipe Soal -->
+        <div class="flex flex-wrap items-center gap-2 pt-1">
+          <span class="text-xs font-semibold text-slate-500 mr-1">Bentuk Soal:</span>
+          <button type="button" data-type="ALL" class="filter-type-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-brand-600 text-white transition">
+            Semua (25)
+          </button>
+          <button type="button" data-type="pg" class="filter-type-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+            Pilihan Ganda (1–15)
+          </button>
+          <button type="button" data-type="pgk" class="filter-type-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+            PG Kompleks (16–20)
+          </button>
+          <button type="button" data-type="bs" class="filter-type-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+            Benar / Salah (21–25)
+          </button>
+        </div>
+      </div>
+
+      <!-- Kontainer Kartu Soal & Pembahasan (Tampilan Per Nomor seperti CBT) -->
+      <div id="solutions-container"></div>
+
+      <!-- Bilah Navigasi Sebelumnya / Selanjutnya (Seperti CBT) -->
+      <div id="cbt-bottom-nav" class="bg-white rounded-2xl shadow-sm border border-slate-200/80 px-5 py-4 flex items-center justify-between gap-3 no-print">
+        <button
+          type="button"
+          id="btn-prev-soal"
+          class="px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 disabled:opacity-40 disabled:pointer-events-none text-slate-700 font-semibold text-sm flex items-center gap-1.5 transition"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+          </svg>
+          <span>Sebelumnya</span>
+        </button>
+
+        <div class="text-xs sm:text-sm font-semibold text-slate-600 text-center">
+          Menampilkan <span id="nav-pos-current" class="font-extrabold text-brand-700">1</span> dari <span id="nav-pos-total" class="font-extrabold text-slate-800">25</span> soal terfilter
+        </div>
+
+        <button
+          type="button"
+          id="btn-next-soal"
+          class="px-4 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 disabled:opacity-40 disabled:pointer-events-none text-white font-semibold text-sm flex items-center gap-1.5 shadow-sm transition"
+        >
+          <span>Selanjutnya</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Pesan Jika Pencarian Kosong -->
+      <div id="empty-state" class="hidden bg-white rounded-3xl border border-slate-200 p-10 text-center">
+        <p class="text-base font-bold text-slate-700">Tidak ada soal yang cocok dengan filter Anda.</p>
+        <p class="text-xs text-slate-500 mt-1">Silakan ubah kata kunci pencarian atau pilih "Semua Tipe".</p>
+        <button type="button" onclick="resetFilters()" class="mt-4 px-4 py-2 rounded-xl bg-brand-600 text-white text-xs font-bold hover:bg-brand-700">
+          Reset Filter
+        </button>
+      </div>
+    </div>
+
+    <!-- Backdrop Gelap untuk Menu Drawer di Layar Potrait / Mobile -->
+    <div id="drawer-backdrop" class="fixed inset-0 z-40 bg-slate-900/50 backdrop-blur-xs hidden lg:hidden transition-opacity"></div>
+
+    <!-- Kolom Kanan: Navigasi Nomor Cepat & Ringkasan Kunci (Drawer pada layar potrait, Sidebar pada layar besar) -->
+    <aside id="nav-drawer-panel" class="hidden lg:block lg:col-span-4 space-y-5 lg:sticky lg:top-24 no-print fixed inset-x-3 bottom-3 top-20 z-50 overflow-y-auto bg-slate-50/95 lg:bg-transparent p-3.5 lg:p-0 rounded-3xl shadow-2xl lg:shadow-none border border-slate-200 lg:border-0">
+      <!-- Header Khusus Drawer Mobile / Potrait -->
+      <div class="flex lg:hidden items-center justify-between bg-white px-4 py-3 rounded-2xl border border-slate-200/80 shadow-xs">
+        <div class="flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-brand-600"></span>
+          <h3 class="font-extrabold text-slate-800 text-sm">Menu Navigasi & Rekap Kunci</h3>
+        </div>
+        <button
+          type="button"
+          id="btn-close-drawer"
+          class="px-3 py-1.5 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 font-bold text-xs flex items-center gap-1 transition"
+        >
+          <span>Tutup</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Navigasi Nomor -->
+      <div class="bg-white rounded-3xl shadow-sm border border-slate-200/80 p-5 sm:p-6 space-y-4">
+        <div class="flex items-center justify-between">
+          <h3 class="font-bold text-slate-800 text-base">Navigasi Nomor Soal</h3>
+          <span id="nav-filtered-badge" class="text-xs font-semibold text-brand-700 bg-brand-50 px-2.5 py-1 rounded-lg">25 Butir</span>
+        </div>
+
+        <div class="flex flex-wrap gap-3 text-[11px] font-medium text-slate-600 bg-slate-50 p-2.5 rounded-xl border border-slate-100">
+          <div class="flex items-center gap-1.5">
+            <span class="w-3 h-3 rounded bg-emerald-600 inline-block"></span>
+            <span>Transformasi Fungsi</span>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <span class="w-3 h-3 rounded bg-indigo-600 inline-block"></span>
+            <span>Kombinatorika</span>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <span class="w-3 h-3 rounded ring-2 ring-slate-900 bg-white inline-block"></span>
+            <span>Aktif</span>
+          </div>
+        </div>
+
+        <div id="quick-nav-grid" class="grid grid-cols-5 gap-2"></div>
+      </div>
+
+      <!-- Tabel Rekap Kunci Singkat -->
+      <div class="bg-white rounded-3xl shadow-sm border border-slate-200/80 p-5 sm:p-6 space-y-3">
+        <h3 class="font-bold text-slate-800 text-sm">Rekapitulasi Kunci Jawaban Cepat</h3>
+        <div class="max-h-72 overflow-y-auto rounded-xl border border-slate-200">
+          <table class="w-full text-left border-collapse text-xs">
+            <thead class="bg-slate-100 text-slate-700 sticky top-0">
+              <tr>
+                <th class="p-2.5 font-bold">No</th>
+                <th class="p-2.5 font-bold">Tipe</th>
+                <th class="p-2.5 font-bold">Materi</th>
+                <th class="p-2.5 font-bold text-brand-700">Kunci</th>
+              </tr>
+            </thead>
+            <tbody id="quick-key-table" class="divide-y divide-slate-100"></tbody>
+          </table>
+        </div>
+      </div>
+    </aside>
+
+  </main>
+
+  <!-- =====================================================================
+       SCRIPT DATA SOAL & PEMBAHASAN LANGKAH DEMI LANGKAH
+  ====================================================================== -->
+  <script>
+    const SOAL_DAN_PEMBAHASAN = [
+      // ==================== BAGIAN A: PILIHAN GANDA (1–15) ====================
+      {
+        no: 1,
+        id: "MTK12-01",
+        type: "pg",
+        topic: "TF",
+        topicName: "Transformasi Fungsi",
+        level: "MOTS (C3)",
+        islam: true,
+        stimulus: "Allah menciptakan segala sesuatu menurut ukuran (QS. Al-Qamar: 49). Seorang pengrajin masjid memodelkan lengkung ornamen dengan $f(x) = x^2 + 1$, lalu menggesernya $3$ satuan ke kanan dan $2$ satuan ke bawah dengan ukuran yang presisi.",
+        question: "Persamaan fungsi hasil pergeseran tersebut adalah ....",
+        options: [
+          { key: "A", text: "$y = x^2 + 6x + 8$" },
+          { key: "B", text: "$y = x^2 - 6x + 10$" },
+          { key: "C", text: "$y = x^2 - 6x + 8$" },
+          { key: "D", text: "$y = x^2 - 6x + 12$" },
+          { key: "E", text: "$y = x^2 + 6x + 12$" }
+        ],
+        answerDisplay: "C. $y = x^2 - 6x + 8$",
+        correctKeys: ["C"],
+        steps: [
+          "<strong>Identifikasi aturan translasi (pergeseran):</strong><br/>Jika grafik $y = f(x)$ digeser sejauh $a$ satuan ke kanan ($a > 0$) dan $b$ satuan ke bawah ($b > 0$), maka persamaan bayangannya adalah:<br/>$$y = f(x - a) - b$$",
+          "<strong>Substitusi nilai pergeseran ($a = 3$ ke kanan, $b = 2$ ke bawah):</strong><br/>$$y = f(x - 3) - 2$$",
+          "<strong>Masukkan ke dalam fungsi asal $f(x) = x^2 + 1$:</strong><br/>$$\\begin{aligned} y &= \\left((x - 3)^2 + 1\\right) - 2 \\\\ &= (x^2 - 6x + 9) + 1 - 2 \\\\ &= x^2 - 6x + 8 \\end{aligned}$$",
+          "Jadi, persamaan fungsi hasil pergeseran adalah <strong>$y = x^2 - 6x + 8$ (Pilihan C)</strong>."
+        ]
+      },
+      {
+        no: 2,
+        id: "MTK12-02",
+        type: "pg",
+        topic: "TF",
+        topicName: "Transformasi Fungsi",
+        level: "LOTS (C2)",
+        islam: true,
+        stimulus: "Bentuk grafik tidak berubah walau digeser, seperti sikap istiqamah yang tetap teguh walau keadaan berubah. Sebuah garis dinyatakan dengan $f(x) = 2x + 1$, lalu digeser $2$ satuan ke kiri.",
+        question: "Persamaan garis hasil pergeseran adalah ....",
+        options: [
+          { key: "A", text: "$y = 2x + 5$" },
+          { key: "B", text: "$y = 2x - 3$" },
+          { key: "C", text: "$y = 2x + 3$" },
+          { key: "D", text: "$y = 2x - 1$" },
+          { key: "E", text: "$y = 2x + 6$" }
+        ],
+        answerDisplay: "A. $y = 2x + 5$",
+        correctKeys: ["A"],
+        steps: [
+          "<strong>Identifikasi aturan translasi horizontal ke kiri:</strong><br/>Pergeseran grafik $y = f(x)$ sejauh $h$ satuan ke kiri mengubah variabel $x$ menjadi $(x + h)$, sehingga bayangannya adalah $y = f(x + h)$.",
+          "<strong>Substitusi $h = 2$ ke fungsi $f(x) = 2x + 1$:</strong><br/>$$\\begin{aligned} y &= f(x + 2) \\\\ &= 2(x + 2) + 1 \\\\ &= 2x + 4 + 1 \\\\ &= 2x + 5 \\end{aligned}$$",
+          "Jadi, persamaan garis hasil pergeseran adalah <strong>$y = 2x + 5$ (Pilihan A)</strong>."
+        ]
+      },
+      {
+        no: 3,
+        id: "MTK12-03",
+        type: "pg",
+        topic: "TF",
+        topicName: "Transformasi Fungsi",
+        level: "MOTS (C3)",
+        islam: true,
+        stimulus: "Pada kaligrafi cermin (<em>muthanna</em>), bagian kiri pola dimodelkan dengan $f(x) = 2x^2 + 3x - 1$. Bagian kanan dibuat dengan mencerminkannya terhadap sumbu $Y$, mengingat Allah meletakkan neraca keseimbangan (QS. Ar-Rahman: 7–8).",
+        question: "Persamaan fungsi untuk bagian kanan adalah ....",
+        options: [
+          { key: "A", text: "$y = -2x^2 - 3x + 1$" },
+          { key: "B", text: "$y = 2x^2 + 3x + 1$" },
+          { key: "C", text: "$y = -2x^2 + 3x + 1$" },
+          { key: "D", text: "$y = 2x^2 + 3x - 1$" },
+          { key: "E", text: "$y = 2x^2 - 3x - 1$" }
+        ],
+        answerDisplay: "E. $y = 2x^2 - 3x - 1$",
+        correctKeys: ["E"],
+        steps: [
+          "<strong>Identifikasi aturan refleksi terhadap sumbu $Y$:</strong><br/>Pencerminan grafik fungsi $y = f(x)$ terhadap sumbu $Y$ mengikuti aturan $(x, y) \\rightarrow (-x, y)$, sehingga persamaan bayangannya adalah:<br/>$$y = f(-x)$$",
+          "<strong>Substitusikan $-x$ ke dalam $f(x) = 2x^2 + 3x - 1$:</strong><br/>$$\\begin{aligned} y &= f(-x) \\\\ &= 2(-x)^2 + 3(-x) - 1 \\\\ &= 2x^2 - 3x - 1 \\end{aligned}$$",
+          "Jadi, persamaan fungsi untuk bagian kanan adalah <strong>$y = 2x^2 - 3x - 1$ (Pilihan E)</strong>."
+        ]
+      },
+      {
+        no: 4,
+        id: "MTK12-04",
+        type: "pg",
+        topic: "TF",
+        topicName: "Transformasi Fungsi",
+        level: "MOTS (C3)",
+        islam: false,
+        stimulus: "Tim desain motif karawo Gorontalo membuat motif dari parabola $f(x) = x^2 - 4x + 5$, lalu mencerminkannya terhadap sumbu $X$.",
+        question: "Koordinat titik puncak bayangan parabola tersebut adalah ....",
+        options: [
+          { key: "A", text: "$(-2, 1)$" },
+          { key: "B", text: "$(2, -1)$" },
+          { key: "C", text: "$(-2, -1)$" },
+          { key: "D", text: "$(1, 2)$" },
+          { key: "E", text: "$(-1, 2)$" }
+        ],
+        answerDisplay: "B. $(2, -1)$",
+        correctKeys: ["B"],
+        steps: [
+          "<strong>Langkah 1 — Tentukan titik puncak parabola asal $f(x) = x^2 - 4x + 5$:</strong><br/>Dengan $a = 1$, $b = -4$, dan $c = 5$, absis titik puncak adalah:<br/>$$x_p = -\\frac{b}{2a} = -\\frac{-4}{2(1)} = 2$$<br/>Ordinat titik puncak adalah:<br/>$$y_p = f(2) = (2)^2 - 4(2) + 5 = 4 - 8 + 5 = 1$$<br/>Diperoleh titik puncak asal $P(2, 1)$.",
+          "<strong>Langkah 2 — Cerminkan titik puncak $P(2, 1)$ terhadap sumbu $X$:</strong><br/>Aturan refleksi terhadap sumbu $X$ adalah $(x, y) \\rightarrow (x, -y)$.<br/>$$P(2, 1) \\xrightarrow{\\text{Sumbu } X} P'(2, -1)$$",
+          "Jadi, koordinat titik puncak bayangan parabola tersebut adalah <strong>$(2, -1)$ (Pilihan B)</strong>."
+        ]
+      },
+      {
+        no: 5,
+        id: "MTK12-05",
+        type: "pg",
+        topic: "TF",
+        topicName: "Transformasi Fungsi",
+        level: "MOTS (C3)",
+        islam: true,
+        stimulus: "Mengingat tidak ada ketidakseimbangan pada ciptaan Allah (QS. Al-Mulk: 3), seorang arsitek membuat maket kubah masjid dari model $f(x) = -x^2 + 4$ dengan dilatasi vertikal faktor skala $\\frac{1}{2}$ agar proporsinya terjaga.",
+        question: "Persamaan fungsi untuk maket kubah tersebut adalah ....",
+        options: [
+          { key: "A", text: "$y = -2x^2 + 8$" },
+          { key: "B", text: "$y = -x^2 + 2$" },
+          { key: "C", text: "$y = -\\frac{1}{2}x^2 + 4$" },
+          { key: "D", text: "$y = -\\frac{1}{2}x^2 + 2$" },
+          { key: "E", text: "$y = -x^2 + 4$" }
+        ],
+        answerDisplay: "D. $y = -\\frac{1}{2}x^2 + 2$",
+        correctKeys: ["D"],
+        steps: [
+          "<strong>Identifikasi aturan dilatasi vertikal:</strong><br/>Dilatasi vertikal pada grafik fungsi $y = f(x)$ dengan faktor skala $k$ menghasilkan bayangan:<br/>$$y = k \\cdot f(x)$$",
+          "<strong>Substitusi $k = \\frac{1}{2}$ dan $f(x) = -x^2 + 4$:</strong><br/>$$\\begin{aligned} y &= \\frac{1}{2}(-x^2 + 4) \\\\ &= -\\frac{1}{2}x^2 + 2 \\end{aligned}$$",
+          "Jadi, persamaan fungsi untuk maket kubah tersebut adalah <strong>$y = -\\frac{1}{2}x^2 + 2$ (Pilihan D)</strong>."
+        ]
+      },
+      {
+        no: 6,
+        id: "MTK12-06",
+        type: "pg",
+        topic: "TF",
+        topicName: "Transformasi Fungsi",
+        level: "LOTS (C2)",
+        islam: false,
+        stimulus: "Pada dilatasi horizontal dengan faktor skala $k$, fungsi $y = f(x)$ menjadi $y = f(k \\cdot x)$. Sebuah desain logo dimodelkan dengan $f(x) = x^2 + 2x$, lalu mengalami dilatasi horizontal dengan faktor skala $2$.",
+        question: "Persamaan fungsi hasil dilatasi tersebut adalah ....",
+        options: [
+          { key: "A", text: "$y = 2x^2 + 4x$" },
+          { key: "B", text: "$y = 4x^2 + 4x$" },
+          { key: "C", text: "$y = 4x^2 + 2x$" },
+          { key: "D", text: "$y = \\frac{x^2}{4} + x$" },
+          { key: "E", text: "$y = 2x^2 + 2x$" }
+        ],
+        answerDisplay: "B. $y = 4x^2 + 4x$",
+        correctKeys: ["B"],
+        steps: [
+          "<strong>Gunakan aturan pada stimulus:</strong><br/>Dengan faktor skala $k = 2$, persamaan fungsi berubah menjadi $y = f(2x)$.",
+          "<strong>Substitusikan $2x$ ke setiap variabel $x$ pada $f(x) = x^2 + 2x$:</strong><br/>$$\\begin{aligned} y &= f(2x) \\\\ &= (2x)^2 + 2(2x) \\\\ &= 4x^2 + 4x \\end{aligned}$$",
+          "Jadi, persamaan fungsi hasil dilatasi tersebut adalah <strong>$y = 4x^2 + 4x$ (Pilihan B)</strong>."
+        ]
+      },
+      {
+        no: 7,
+        id: "MTK12-07",
+        type: "pg",
+        topic: "TF",
+        topicName: "Transformasi Fungsi",
+        level: "LOTS (C2)",
+        islam: true,
+        stimulus: "Allah berfirman bahwa matahari dan bulan masing-masing beredar pada garis edarnya (QS. Yasin: 40). Dalam pelajaran rotasi, titik $A(4, -1)$ diputar $90^\\circ$ searah jarum jam dengan pusat $(0, 0)$ menurut aturan $(x, y) \\rightarrow (y, -x)$.",
+        question: "Koordinat bayangan titik $A$ adalah ....",
+        options: [
+          { key: "A", text: "$(-1, -4)$" },
+          { key: "B", text: "$(-4, -1)$" },
+          { key: "C", text: "$(-4, 1)$" },
+          { key: "D", text: "$(4, 1)$" },
+          { key: "E", text: "$(-1, 4)$" }
+        ],
+        answerDisplay: "A. $(-1, -4)$",
+        correctKeys: ["A"],
+        steps: [
+          "<strong>Terapkan aturan rotasi $90^\\circ$ searah jarum jam:</strong><br/>$$(x, y) \\rightarrow (y, -x)$$",
+          "<strong>Substitusi koordinat titik asal $A(4, -1)$ ($x = 4$ dan $y = -1$):</strong><br/>$$A(4, -1) \\rightarrow A'(-1, -(4)) = A'(-1, -4)$$",
+          "Jadi, koordinat bayangan titik $A$ adalah <strong>$(-1, -4)$ (Pilihan A)</strong>."
+        ]
+      },
+      {
+        no: 8,
+        id: "MTK12-08",
+        type: "pg",
+        topic: "TF",
+        topicName: "Transformasi Fungsi",
+        level: "MOTS (C3)",
+        islam: false,
+        stimulus: "Sebuah garis lurus pada desain ornamen dinyatakan dengan $y = 3x - 2$. Garis tersebut dirotasi $180^\\circ$ terhadap titik asal $(0, 0)$ menurut aturan $(x, y) \\rightarrow (-x, -y)$.",
+        question: "Persamaan garis bayangannya adalah ....",
+        options: [
+          { key: "A", text: "$y = -3x + 2$" },
+          { key: "B", text: "$y = -3x - 2$" },
+          { key: "C", text: "$y = 3x - 2$" },
+          { key: "D", text: "$y = -\\frac{x}{3} + 2$" },
+          { key: "E", text: "$y = 3x + 2$" }
+        ],
+        answerDisplay: "E. $y = 3x + 2$",
+        correctKeys: ["E"],
+        steps: [
+          "<strong>Identifikasi hubungan koordinat asal dan bayangan:</strong><br/>Dari aturan $(x, y) \\rightarrow (-x, -y)$, diperoleh $x' = -x \\iff x = -x'$ dan $y' = -y \\iff y = -y'$.",
+          "<strong>Substitusikan $x = -x'$ dan $y = -y'$ ke persamaan garis $y = 3x - 2$:</strong><br/>$$\\begin{aligned} -y' &= 3(-x') - 2 \\\\ -y' &= -3x' - 2 \\quad \\text{(kalikan kedua ruas dengan }-1\\text{)} \\\\ y' &= 3x' + 2 \\end{aligned}$$",
+          "Dengan menuliskan kembali dalam variabel $x$ dan $y$, persamaan garis bayangannya adalah <strong>$y = 3x + 2$ (Pilihan E)</strong>."
+        ]
+      },
+      {
+        no: 9,
+        id: "MTK12-09",
+        type: "pg",
+        topic: "KB",
+        topicName: "Kombinatorika",
+        level: "LOTS (C2)",
+        islam: false,
+        stimulus: "Dari rumah ke masjid, seorang siswa dapat melewati sekolah: ada $3$ jalan dari rumah ke sekolah dan $2$ jalan dari sekolah ke masjid. Selain itu, tersedia $4$ jalan langsung dari rumah ke masjid tanpa melewati sekolah.",
+        question: "Banyaknya cara pergi dari rumah ke masjid adalah ....",
+        options: [
+          { key: "A", text: "$9$" },
+          { key: "B", text: "$6$" },
+          { key: "C", text: "$10$" },
+          { key: "D", text: "$18$" },
+          { key: "E", text: "$24$" }
+        ],
+        answerDisplay: "C. $10$",
+        correctKeys: ["C"],
+        steps: [
+          "<strong>Rute 1 — Melewati sekolah (Aturan Perkalian):</strong><br/>Terdapat $3$ jalan dari rumah ke sekolah dan dilanjutkan $2$ jalan dari sekolah ke masjid.<br/>$$\\text{Banyak cara Rute 1} = 3 \\times 2 = 6\\text{ cara}$$",
+          "<strong>Rute 2 — Jalan langsung tanpa melewati sekolah:</strong><br/>$$\\text{Banyak cara Rute 2} = 4\\text{ cara}$$",
+          "<strong>Total keseluruhan cara (Aturan Penjumlahan, karena kedua rute saling lepas):</strong><br/>$$\\text{Total cara} = 6 + 4 = 10\\text{ cara}$$",
+          "Jadi, banyaknya cara pergi dari rumah ke masjid adalah <strong>$10$ (Pilihan C)</strong>."
+        ]
+      },
+      {
+        no: 10,
+        id: "MTK12-10",
+        type: "pg",
+        topic: "KB",
+        topicName: "Kombinatorika",
+        level: "HOTS (C4)",
+        islam: true,
+        stimulus: "Jabatan di Rohis adalah amanah yang dipilih secara musyawarah. Dari $6$ calon pengurus akan dipilih seorang Ketua, seorang Sekretaris, dan seorang Bendahara.",
+        question: "Banyaknya susunan pengurus yang mungkin adalah ....",
+        options: [
+          { key: "A", text: "$20$" },
+          { key: "B", text: "$90$" },
+          { key: "C", text: "$100$" },
+          { key: "D", text: "$120$" },
+          { key: "E", text: "$216$" }
+        ],
+        answerDisplay: "D. $120$",
+        correctKeys: ["D"],
+        steps: [
+          "<strong>Identifikasi konsep permutasi:</strong><br/>Karena jabatan Ketua, Sekretaris, dan Bendahara memiliki kedudukan berbeda (urutan diperhatikan), digunakan permutasi $3$ unsur dari $6$ unsur: $P(6, 3)$.",
+          "<strong>Hitung nilai $P(6, 3)$:</strong><br/>$$\\begin{aligned} P(6, 3) &= \\frac{6!}{(6 - 3)!} = \\frac{6!}{3!} \\\\ &= 6 \\times 5 \\times 4 \\\\ &= 120 \\end{aligned}$$",
+          "Jadi, banyaknya susunan pengurus yang mungkin adalah <strong>$120$ (Pilihan D)</strong>."
+        ]
+      },
+      {
+        no: 11,
+        id: "MTK12-11",
+        type: "pg",
+        topic: "KB",
+        topicName: "Kombinatorika",
+        level: "MOTS (C3)",
+        islam: false,
+        stimulus: "Nomor peserta lomba terdiri atas $3$ angka berbeda yang disusun dari angka $2, 3, 4, 5, 6, 7$, dan nomor tersebut harus berupa bilangan ganjil.",
+        question: "Banyaknya nomor peserta yang dapat dibentuk adalah ....",
+        options: [
+          { key: "A", text: "$30$" },
+          { key: "B", text: "$60$" },
+          { key: "C", text: "$75$" },
+          { key: "D", text: "$120$" },
+          { key: "E", text: "$180$" }
+        ],
+        answerDisplay: "B. $60$",
+        correctKeys: ["B"],
+        steps: [
+          "<strong>Identifikasi angka yang tersedia:</strong><br/>Terdapat $6$ angka: $\\{2, 3, 4, 5, 6, 7\\}$, dengan angka ganjil yaitu $\\{3, 5, 7\\}$ (ada $3$ angka ganjil).",
+          "<strong>Gunakan aturan pengisian tempat (<em>filling slots</em>) mulai dari syarat khusus (posisi satuan):</strong><br/>• <strong>Tempat Satuan:</strong> Harus angka ganjil $\\{3, 5, 7\\}$ $\\rightarrow$ ada <strong>$3$ pilihan</strong>.<br/>• <strong>Tempat Ratusan:</strong> Dari $6$ angka, $1$ sudah dipakai di satuan (harus berbeda) $\\rightarrow$ tersisa <strong>$5$ pilihan</strong>.<br/>• <strong>Tempat Puluhan:</strong> Sudah terpakai $2$ angka $\\rightarrow$ tersisa <strong>$4$ pilihan</strong>.",
+          "<strong>Kalikan seluruh pilihan:</strong><br/>$$\\text{Banyak nomor} = 5 \\times 4 \\times 3 = 60$$",
+          "Jadi, banyaknya nomor peserta yang dapat dibentuk adalah <strong>$60$ (Pilihan B)</strong>."
+        ]
+      },
+      {
+        no: 12,
+        id: "MTK12-12",
+        type: "pg",
+        topic: "KB",
+        topicName: "Kombinatorika",
+        level: "MOTS (C3)",
+        islam: false,
+        stimulus: "Panitia lomba cerdas cermat membuat kode dengan menyusun semua huruf pada kata <strong>ZAKAT</strong>.",
+        question: "Banyaknya kode berbeda yang dapat dibentuk adalah ....",
+        options: [
+          { key: "A", text: "$60$" },
+          { key: "B", text: "$120$" },
+          { key: "C", text: "$24$" },
+          { key: "D", text: "$30$" },
+          { key: "E", text: "$10$" }
+        ],
+        answerDisplay: "A. $60$",
+        correctKeys: ["A"],
+        steps: [
+          "<strong>Analisis huruf pada kata ZAKAT:</strong><br/>• Total huruf: $n = 5$ huruf (Z, A, K, A, T).<br/>• Huruf yang sama: huruf <strong>A</strong> muncul sebanyak $2$ kali ($k_1 = 2$).",
+          "<strong>Gunakan rumus permutasi dengan unsur yang sama:</strong><br/>$$P = \\frac{5!}{2!} = \\frac{5 \\times 4 \\times 3 \\times 2!}{2!} = 5 \\times 4 \\times 3 = 60$$",
+          "Jadi, banyaknya kode berbeda yang dapat dibentuk adalah <strong>$60$ (Pilihan A)</strong>."
+        ]
+      },
+      {
+        no: 13,
+        id: "MTK12-13",
+        type: "pg",
+        topic: "KB",
+        topicName: "Kombinatorika",
+        level: "HOTS (C4)",
+        islam: true,
+        stimulus: "Enam siswa mengikuti halaqah dan duduk melingkar untuk bermusyawarah. Allah memuji orang-orang yang urusannya diputuskan dengan musyawarah di antara mereka (QS. Asy-Syura: 38).",
+        question: "Banyaknya susunan duduk melingkar yang berbeda adalah ....",
+        options: [
+          { key: "A", text: "$24$" },
+          { key: "B", text: "$60$" },
+          { key: "C", text: "$360$" },
+          { key: "D", text: "$720$" },
+          { key: "E", text: "$120$" }
+        ],
+        answerDisplay: "E. $120$",
+        correctKeys: ["E"],
+        steps: [
+          "<strong>Gunakan rumus permutasi siklis (melingkar):</strong><br/>Untuk $n$ unsur yang duduk melingkar, banyaknya susunan berbeda adalah:<br/>$$P_{\\text{siklis}} = (n - 1)!$$",
+          "<strong>Substitusi $n = 6$:</strong><br/>$$\\begin{aligned} P_{\\text{siklis}} &= (6 - 1)! = 5! \\\\ &= 5 \\times 4 \\times 3 \\times 2 \\times 1 \\\\ &= 120 \\end{aligned}$$",
+          "Jadi, banyaknya susunan duduk melingkar yang berbeda adalah <strong>$120$ (Pilihan E)</strong>."
+        ]
+      },
+      {
+        no: 14,
+        id: "MTK12-14",
+        type: "pg",
+        topic: "KB",
+        topicName: "Kombinatorika",
+        level: "LOTS (C2)",
+        islam: false,
+        stimulus: "Dalam lomba cerdas cermat yang diikuti $n$ peserta, akan ditentukan Juara $1$ dan Juara $2$. Banyaknya susunan juara yang mungkin adalah $30$.",
+        question: "Nilai $n$ adalah ....",
+        options: [
+          { key: "A", text: "$4$" },
+          { key: "B", text: "$5$" },
+          { key: "C", text: "$6$" },
+          { key: "D", text: "$15$" },
+          { key: "E", text: "$30$" }
+        ],
+        answerDisplay: "C. $6$",
+        correctKeys: ["C"],
+        steps: [
+          "<strong>Susun persamaan permutasi $P(n, 2) = 30$:</strong><br/>$$\\begin{aligned} \\frac{n!}{(n - 2)!} &= 30 \\\\ n(n - 1) &= 30 \\end{aligned}$$",
+          "<strong>Selesaikan persamaan kuadrat atau faktorkan dua bilangan berurutan:</strong><br/>$$n^2 - n - 30 = 0 \\iff (n - 6)(n + 5) = 0$$<br/>Diperoleh $n = 6$ atau $n = -5$. Karena jumlah peserta harus positif ($n > 0$), maka $n = 6$.",
+          "Jadi, nilai $n$ adalah <strong>$6$ (Pilihan C)</strong>."
+        ]
+      },
+      {
+        no: 15,
+        id: "MTK12-15",
+        type: "pg",
+        topic: "KB",
+        topicName: "Kombinatorika",
+        level: "HOTS (C4)",
+        islam: false,
+        stimulus: "Empat siswa bernama $A, B, C,$ dan $D$ berfoto berjajar dalam satu baris. Siswa $A$ dan $B$ harus selalu berdampingan.",
+        question: "Banyaknya susunan foto yang mungkin adalah ....",
+        options: [
+          { key: "A", text: "$6$" },
+          { key: "B", text: "$8$" },
+          { key: "C", text: "$10$" },
+          { key: "D", text: "$12$" },
+          { key: "E", text: "$24$" }
+        ],
+        answerDisplay: "D. $12$",
+        correctKeys: ["D"],
+        steps: [
+          "<strong>Langkah 1 — Ikat siswa $A$ dan $B$ menjadi satu kesatuan:</strong><br/>Objek yang disusun kini ada $3$ kelompok, yaitu $[AB]$, $C$, dan $D$. Banyaknya susunan ketiga kelompok ini adalah $3! = 6$ cara.",
+          "<strong>Langkah 2 — Hitung pertukaran posisi di dalam kelompok $[AB]$:</strong><br/>Siswa $A$ dan $B$ dapat bertukar posisi ($AB$ atau $BA$) sebanyak $2! = 2$ cara.",
+          "<strong>Langkah 3 — Kalikan kedua langkah:</strong><br/>$$\\text{Total susunan} = 3! \\times 2! = 6 \\times 2 = 12$$",
+          "Jadi, banyaknya susunan foto yang mungkin adalah <strong>$12$ (Pilihan D)</strong>."
+        ]
+      },
+
+      // ==================== BAGIAN B: PILIHAN GANDA KOMPLEKS (16–20) ====================
+      {
+        no: 16,
+        id: "MTK12-16",
+        type: "pgk",
+        topic: "TF",
+        topicName: "Transformasi Fungsi",
+        level: "MOTS (C3)",
+        islam: false,
+        stimulus: "Siswa menyelidiki hasil rotasi $90^\\circ$ searah jarum jam (pusat $(0, 0)$, aturan $(x, y) \\rightarrow (y, -x)$) terhadap grafik $y = 2x$ dan $y = x^2$.",
+        question: "Pilih <strong>2 pernyataan</strong> yang benar!",
+        options: [
+          { key: "A", text: "Bayangan $y = 2x$ berupa garis $y = -\\frac{1}{2}x$ yang masih merupakan fungsi" },
+          { key: "B", text: "Bayangan $y = x^2$ berupa parabola membuka ke samping sehingga bukan fungsi" },
+          { key: "C", text: "Bayangan $y = x^2$ tetap berupa fungsi sebab bentuk parabolanya tidak berubah" },
+          { key: "D", text: "Bayangan $y = 2x$ memotong garis vertikal tertentu di dua titik berbeda" },
+          { key: "E", text: "Rotasi $90^\\circ$ selalu menghasilkan fungsi dari setiap fungsi yang diputar" }
+        ],
+        answerDisplay: "A dan B",
+        correctKeys: ["A", "B"],
+        steps: [
+          "<strong>Analisis Grafik 1 ($y = 2x$):</strong><br/>Dengan aturan rotasi $(x, y) \\rightarrow (y, -x)$, diperoleh $x' = y$ dan $y' = -x \\iff x = -y'$.<br/>Substitusikan ke $y = 2x$: $x' = 2(-y') \\iff y' = -\\frac{1}{2}x'$. Ini adalah fungsi linear, sehingga <strong>Pernyataan A BENAR</strong> dan <strong>D SALAH</strong>.",
+          "<strong>Analisis Grafik 2 ($y = x^2$):</strong><br/>Substitusikan $y = x'$ dan $x = -y'$ ke $y = x^2$: diperoleh $x' = (-y')^2 \\iff x = y^2$. Grafik $x = y^2$ adalah parabola yang membuka ke kanan (sumbu simetri mendatar). Karena satu nilai $x > 0$ memiliki dua nilai $y$ ($y = \\pm\\sqrt{x}$), maka bukan merupakan fungsi (gagal uji garis vertikal). Sehingga <strong>Pernyataan B BENAR</strong>, sedangkan <strong>C dan E SALAH</strong>."
+        ]
+      },
+      {
+        no: 17,
+        id: "MTK12-17",
+        type: "pgk",
+        topic: "TF",
+        topicName: "Transformasi Fungsi",
+        level: "HOTS (C4)",
+        islam: true,
+        stimulus: "Seorang perancang motif mengikuti keteraturan ciptaan Allah (QS. Al-Mulk: 3): tidak ada ketidakseimbangan, sehingga setiap transformasi dikerjakan sesuai aturan dan urutannya.",
+        question: "Pilih <strong>3 pasangan transformasi</strong> yang hasil akhirnya tetap sama jika urutannya dibalik!",
+        options: [
+          { key: "A", text: "Refleksi terhadap sumbu $X$ dan translasi horizontal" },
+          { key: "B", text: "Refleksi terhadap sumbu $Y$ dan translasi vertikal" },
+          { key: "C", text: "Translasi vertikal dan refleksi terhadap sumbu $X$" },
+          { key: "D", text: "Dua translasi yang dikerjakan secara berurutan" },
+          { key: "E", text: "Translasi vertikal dan dilatasi vertikal dengan faktor $k$" }
+        ],
+        answerDisplay: "A, B, dan D",
+        correctKeys: ["A", "B", "D"],
+        steps: [
+          "<strong>Prinsip Komutatif Transformasi:</strong> Dua transformasi yang bekerja pada sumbu yang saling bebas (sumbu $X$ saja vs sumbu $Y$ saja) atau sesama translasi bersifat komutatif (urutannya boleh dibalik).",
+          "• <strong>Pernyataan A (BENAR):</strong> Refleksi sumbu $X$ mengubah $y \\rightarrow -y$, sedangkan translasi horizontal mengubah $x \\rightarrow x + a$. Keduanya bekerja pada koordinat berbeda, sehingga urutan dibalik hasilnya tetap $(x + a, -y)$.",
+          "• <strong>Pernyataan B (BENAR):</strong> Refleksi sumbu $Y$ mengubah $x \\rightarrow -x$, sedangkan translasi vertikal mengubah $y \\rightarrow y + b$. Keduanya bekerja pada koordinat berbeda, sehingga hasilnya tetap $(-x, y + b)$.",
+          "• <strong>Pernyataan C (SALAH):</strong> Jika $y$ digeser $+b$ lalu dicerminkan sumbu $X$, hasilnya $-(y + b) = -y - b$. Jika dibalik, hasilnya $-y + b$ (berbeda).",
+          "• <strong>Pernyataan D (BENAR):</strong> Penjumlahan vektor translasi bersifat komutatif: $(x + a_1 + a_2, y + b_1 + b_2) = (x + a_2 + a_1, y + b_2 + b_1)$.",
+          "• <strong>Pernyataan E (SALAH):</strong> Translasi $+b$ lalu dilatasi $k$ menghasilkan $k(y + b) = ky + kb$, sedangkan jika dibalik menghasilkan $ky + b$ (berbeda untuk $k \\neq 1$)."
+        ]
+      },
+      {
+        no: 18,
+        id: "MTK12-18",
+        type: "pgk",
+        topic: "TF",
+        topicName: "Transformasi Fungsi",
+        level: "MOTS (C3)",
+        islam: false,
+        stimulus: "Fungsi $f(x) = x^2 - 4x + 3$ memiliki akar $x = 1$ dan $x = 3$ serta memotong sumbu $Y$ di $(0, 3)$. Fungsi ini mengalami dilatasi vertikal dengan faktor skala $2$.",
+        question: "Pilih <strong>3 pernyataan</strong> yang benar!",
+        options: [
+          { key: "A", text: "Titik potong sumbu $Y$ bayangan menjadi $(0, 6)$" },
+          { key: "B", text: "Titik potong sumbu $Y$ bayangan tetap di $(0, 3)$" },
+          { key: "C", text: "Titik potong sumbu $X$ bayangan tetap di $x = 1$ dan $x = 3$" },
+          { key: "D", text: "Titik potong sumbu $X$ bayangan menjadi $x = 2$ dan $x = 6$" },
+          { key: "E", text: "Persamaan bayangannya adalah $y = 2x^2 - 8x + 6$" }
+        ],
+        answerDisplay: "A, C, dan E",
+        correctKeys: ["A", "C", "E"],
+        steps: [
+          "<strong>Tentukan persamaan hasil dilatasi vertikal ($k = 2$):</strong><br/>$$y = 2 \\cdot f(x) = 2(x^2 - 4x + 3) = 2x^2 - 8x + 6$$<br/>Maka <strong>Pernyataan E BENAR</strong>.",
+          "<strong>Cek titik potong sumbu $Y$ ($x = 0$):</strong><br/>$$y = 2(0)^2 - 8(0) + 6 = 6 \\rightarrow (0, 6)$$<br/>Maka <strong>Pernyataan A BENAR</strong> dan <strong>B SALAH</strong>.",
+          "<strong>Cek titik potong sumbu $X$ ($y = 0$):</strong><br/>$$2(x^2 - 4x + 3) = 0 \\iff (x - 1)(x - 3) = 0 \\iff x = 1 \\text{ atau } x = 3$$<br/>Dilatasi vertikal hanya mengalikan ordinat $y$ tanpa mengubah absis $x$, sehingga akar-akarnya tetap. Maka <strong>Pernyataan C BENAR</strong> dan <strong>D SALAH</strong>."
+        ]
+      },
+      {
+        no: 19,
+        id: "MTK12-19",
+        type: "pgk",
+        topic: "KB",
+        topicName: "Kombinatorika",
+        level: "HOTS (C4)",
+        islam: true,
+        stimulus: "Panitia zakat fitrah sekolah terdiri atas $5$ petugas yang dipilih secara amanah.",
+        question: "Pilih <strong>2 pernyataan</strong> yang benar!",
+        options: [
+          { key: "A", text: "Memilih Koordinator dan Bendahara dari $5$ petugas ada $20$ cara" },
+          { key: "B", text: "Menyusun $5$ petugas berjajar pada $5$ kursi dapat dilakukan dengan $25$ cara" },
+          { key: "C", text: "Menyusun $5$ petugas berjajar pada $5$ kursi ada $120$ cara" },
+          { key: "D", text: "Menyusun $5$ petugas duduk melingkar mengelilingi meja dapat dilakukan dengan $120$ cara" },
+          { key: "E", text: "Nilai $0!$ sama dengan $0$ sehingga tidak dipakai dalam perhitungan" }
+        ],
+        answerDisplay: "A dan C",
+        correctKeys: ["A", "C"],
+        steps: [
+          "• <strong>Pernyataan A (BENAR):</strong> Memilih $2$ jabatan berbeda (Koordinator & Bendahara) dari $5$ orang adalah $P(5, 2) = 5 \\times 4 = 20$ cara.",
+          "• <strong>Pernyataan B (SALAH) & C (BENAR):</strong> Menyusun $5$ petugas berjajar pada $5$ kursi adalah $5! = 5 \\times 4 \\times 3 \\times 2 \\times 1 = 120$ cara.",
+          "• <strong>Pernyataan D (SALAH):</strong> Susunan duduk melingkar $5$ orang menggunakan permutasi siklis: $(5 - 1)! = 4! = 24$ cara (bukan $120$).",
+          "• <strong>Pernyataan E (SALAH):</strong> Menurut definisi faktorial, nilai $0! = 1$ (bukan $0$)."
+        ]
+      },
+      {
+        no: 20,
+        id: "MTK12-20",
+        type: "pgk",
+        topic: "KB",
+        topicName: "Kombinatorika",
+        level: "MOTS (C3)",
+        islam: true,
+        stimulus: "Para santri tahfiz menghitung dengan teliti (<em>itqan</em>) beberapa nilai dalam latihan faktorial dan permutasi.",
+        question: "Pilih <strong>3 pernyataan</strong> yang benar!",
+        options: [
+          { key: "A", text: "Nilai $4!$ adalah $24$" },
+          { key: "B", text: "Nilai $P(5, 2)$ adalah $20$" },
+          { key: "C", text: "Nilai $0!$ adalah $1$" },
+          { key: "D", text: "Nilai $\\frac{6!}{4!}$ adalah $15$" },
+          { key: "E", text: "Permutasi siklis $4$ unsur adalah $4!$" }
+        ],
+        answerDisplay: "A, B, dan C",
+        correctKeys: ["A", "B", "C"],
+        steps: [
+          "• <strong>Pernyataan A (BENAR):</strong> $4! = 4 \\times 3 \\times 2 \\times 1 = 24$.",
+          "• <strong>Pernyataan B (BENAR):</strong> $P(5, 2) = \\frac{5!}{(5-2)!} = \\frac{5!}{3!} = 5 \\times 4 = 20$.",
+          "• <strong>Pernyataan C (BENAR):</strong> Berdasarkan definisi faktorial, $0! = 1$.",
+          "• <strong>Pernyataan D (SALAH):</strong> $\\frac{6!}{4!} = \\frac{6 \\times 5 \\times 4!}{4!} = 6 \\times 5 = 30$ (bukan $15$).",
+          "• <strong>Pernyataan E (SALAH):</strong> Permutasi siklis $4$ unsur adalah $(4 - 1)! = 3! = 6$ (bukan $4!$). "
+        ]
+      },
+
+      // ==================== BAGIAN C: BENAR / SALAH (21–25) ====================
+      {
+        no: 21,
+        id: "MTK12-21",
+        type: "bs",
+        topic: "TF",
+        topicName: "Transformasi Fungsi",
+        level: "HOTS (C4)",
+        islam: true,
+        stimulus: "Pada kaligrafi cermin (<em>muthanna</em>), bagian kiri pola dimodelkan $f(x) = x^2 + 4x$, lalu dicerminkan untuk membentuk bagian kanan. Allah meletakkan neraca keseimbangan (QS. Ar-Rahman: 7–8).",
+        question: "Tentukan <strong>Benar</strong> atau <strong>Salah</strong> setiap pernyataan berikut!",
+        statements: [
+          "Pencerminan terhadap sumbu $Y$ menghasilkan $y = x^2 - 4x$",
+          "Pencerminan terhadap sumbu $X$ menghasilkan $y = x^2 - 4x$",
+          "Titik dan bayangannya berjarak sama dari cermin, sehingga mencerminkan keseimbangan (<em>mizan</em>)"
+        ],
+        answerDisplay: "Benar – Salah – Benar",
+        correctKeys: ["B", "S", "B"],
+        steps: [
+          "<strong>Pernyataan 1 (BENAR):</strong><br/>Refleksi terhadap sumbu $Y$ mengganti $x$ dengan $-x$: $y = f(-x) = (-x)^2 + 4(-x) = x^2 - 4x$.",
+          "<strong>Pernyataan 2 (SALAH):</strong><br/>Refleksi terhadap sumbu $X$ mengalikan fungsi dengan $-1$: $y = -f(x) = -(x^2 + 4x) = -x^2 - 4x$ (bukan $x^2 - 4x$).",
+          "<strong>Pernyataan 3 (BENAR):</strong><br/>Sifat dasar pencerminan (isometri) adalah jarak titik asal ke garis cermin selalu sama dengan jarak bayangan ke garis cermin, yang selaras dengan konsep keseimbangan (<em>mizan</em>)."
+        ]
+      },
+      {
+        no: 22,
+        id: "MTK12-22",
+        type: "bs",
+        topic: "TF",
+        topicName: "Transformasi Fungsi",
+        level: "LOTS (C2)",
+        islam: false,
+        stimulus: "Garis $f(x) = 2x + 1$ dikenai beberapa transformasi secara terpisah.",
+        question: "Tentukan <strong>Benar</strong> atau <strong>Salah</strong> setiap pernyataan berikut!",
+        statements: [
+          "Translasi $3$ satuan ke kiri menghasilkan $y = 2x - 5$",
+          "Dilatasi vertikal dengan faktor skala $3$ menghasilkan $y = 6x + 3$",
+          "Dilatasi horizontal dengan faktor skala $2$ ($y = f(2x)$) menghasilkan $y = 4x + 1$"
+        ],
+        answerDisplay: "Salah – Benar – Benar",
+        correctKeys: ["S", "B", "B"],
+        steps: [
+          "<strong>Pernyataan 1 (SALAH):</strong><br/>Translasi $3$ satuan ke kiri berarti $y = f(x + 3) = 2(x + 3) + 1 = 2x + 7$ (bukan $2x - 5$, karena $2x - 5$ adalah hasil geser ke kanan $3$ satuan).",
+          "<strong>Pernyataan 2 (BENAR):</strong><br/>Dilatasi vertikal faktor skala $3$ menghasilkan $y = 3 \\cdot f(x) = 3(2x + 1) = 6x + 3$.",
+          "<strong>Pernyataan 3 (BENAR):</strong><br/>Dilatasi horizontal dengan rumus $y = f(2x)$ menghasilkan $y = 2(2x) + 1 = 4x + 1$."
+        ]
+      },
+      {
+        no: 23,
+        id: "MTK12-23",
+        type: "bs",
+        topic: "TF",
+        topicName: "Transformasi Fungsi",
+        level: "HOTS (C4)",
+        islam: true,
+        stimulus: "Seorang perancang motif mengikuti keteraturan ciptaan Allah (QS. Al-Mulk: 3). Fungsi $f(x) = x^2$ dikenai dua transformasi: (i) dilatasi vertikal faktor skala $2$ dan (ii) translasi $3$ satuan ke atas.",
+        question: "Tentukan <strong>Benar</strong> atau <strong>Salah</strong> setiap pernyataan berikut!",
+        statements: [
+          "Urutan (i) lalu (ii) menghasilkan $y = 2x^2 + 3$",
+          "Urutan (ii) lalu (i) menghasilkan $y = 2x^2 + 6$",
+          "Karena hasil kedua urutan tersebut sama, urutan transformasi tidak perlu diperhatikan"
+        ],
+        answerDisplay: "Benar – Benar – Salah",
+        correctKeys: ["B", "B", "S"],
+        steps: [
+          "<strong>Pernyataan 1 (BENAR):</strong><br/>• Tahap (i) dilatasi vertikal skala $2$: $y_1 = 2x^2$.<br/>• Tahap (ii) translasi $3$ ke atas: $y_2 = 2x^2 + 3$.",
+          "<strong>Pernyataan 2 (BENAR):</strong><br/>• Tahap (ii) translasi $3$ ke atas: $y_1 = x^2 + 3$.<br/>• Tahap (i) dilatasi vertikal skala $2$: $y_2 = 2(x^2 + 3) = 2x^2 + 6$.",
+          "<strong>Pernyataan 3 (SALAH):</strong><br/>Hasil pertama ($2x^2 + 3$) berbeda dengan hasil kedua ($2x^2 + 6$). Ini membuktikan bahwa komposisi dilatasi dan translasi pada sumbu yang sama tidak komutatif, sehingga urutan transformasi sangat penting untuk diperhatikan."
+        ]
+      },
+      {
+        no: 24,
+        id: "MTK12-24",
+        type: "bs",
+        topic: "KB",
+        topicName: "Kombinatorika",
+        level: "MOTS (C3)",
+        islam: false,
+        stimulus: "Dalam latihan kaidah pencacahan, siswa menilai beberapa hasil perhitungan.",
+        question: "Tentukan <strong>Benar</strong> atau <strong>Salah</strong> setiap pernyataan berikut!",
+        statements: [
+          "Banyaknya susunan $4$ siswa pada $4$ kursi berjajar adalah $16$",
+          "Nilai $P(5, 2)$ adalah $10$",
+          "Banyaknya susunan huruf berbeda dari kata <strong>MATA</strong> adalah $12$"
+        ],
+        answerDisplay: "Salah – Salah – Benar",
+        correctKeys: ["S", "S", "B"],
+        steps: [
+          "<strong>Pernyataan 1 (SALAH):</strong><br/>Banyaknya susunan $4$ siswa pada $4$ kursi berjajar adalah $4! = 4 \\times 3 \\times 2 \\times 1 = 24$ (bukan $4^2 = 16$).",
+          "<strong>Pernyataan 2 (SALAH):</strong><br/>Nilai permutasi $P(5, 2) = \\frac{5!}{3!} = 5 \\times 4 = 20$ (bukan $10$; nilai $10$ adalah kombinasi $C(5, 2)$).",
+          "<strong>Pernyataan 3 (BENAR):</strong><br/>Kata <strong>MATA</strong> terdiri dari $4$ huruf dengan huruf <strong>A</strong> muncul $2$ kali, sehingga banyak susunannya adalah $\\frac{4!}{2!} = \\frac{24}{2} = 12$."
+        ]
+      },
+      {
+        no: 25,
+        id: "MTK12-25",
+        type: "bs",
+        topic: "KB",
+        topicName: "Kombinatorika",
+        level: "HOTS (C4)",
+        islam: true,
+        stimulus: "Rohis mengadakan buka puasa bersama untuk mempererat ukhuwah. Lima pengurus duduk melingkar mengelilingi satu meja.",
+        question: "Tentukan <strong>Benar</strong> atau <strong>Salah</strong> setiap pernyataan berikut!",
+        statements: [
+          "Banyaknya susunan duduk melingkar yang berbeda adalah $24$",
+          "Jika kelima pengurus duduk berjajar pada $5$ kursi, banyaknya susunan adalah $24$",
+          "Permutasi siklis dari $n$ unsur dinyatakan dengan $n!$"
+        ],
+        answerDisplay: "Benar – Salah – Salah",
+        correctKeys: ["B", "S", "S"],
+        steps: [
+          "<strong>Pernyataan 1 (BENAR):</strong><br/>Banyaknya susunan duduk melingkar untuk $5$ orang adalah $(5 - 1)! = 4! = 24$.",
+          "<strong>Pernyataan 2 (SALAH):</strong><br/>Jika duduk berjajar lurus pada $5$ kursi, banyaknya susunan adalah permutasi linear $5! = 120$ (bukan $24$).",
+          "<strong>Pernyataan 3 (SALAH):</strong><br/>Rumus permutasi siklis dari $n$ unsur adalah $(n - 1)!$, sedangkan $n!$ adalah permutasi linear dari $n$ unsur."
+        ]
+      }
+    ];
+
+    /**
+     * =====================================================================
+     * STATE & LOGIKA RENDER INTERAKTIF (MODE PER NOMOR SEPERTI CBT)
+     * =====================================================================
+     */
+    let filterState = {
+      search: "",
+      topic: "ALL",
+      type: "ALL",
+      showAllExplanations: true,
+      currentIndex: 0
+    };
+
+    window.addEventListener("DOMContentLoaded", () => {
+      renderCurrentView();
+      setupEvents();
+    });
+
+    function getFilteredQuestions() {
+      const query = filterState.search.trim().toLowerCase();
+      return SOAL_DAN_PEMBAHASAN.filter((item) => {
+        if (filterState.topic !== "ALL" && item.topic !== filterState.topic) return false;
+        if (filterState.type !== "ALL" && item.type !== filterState.type) return false;
+
+        if (query) {
+          const searchableText = [
+            `soal ${item.no}`,
+            `nomor ${item.no}`,
+            item.no.toString(),
+            item.stimulus,
+            item.question,
+            item.answerDisplay,
+            item.steps.join(" ")
+          ].join(" ").toLowerCase();
+          return searchableText.includes(query);
+        }
+        return true;
+      });
+    }
+
+    function renderCurrentView() {
+      const filtered = getFilteredQuestions();
+      if (filterState.currentIndex >= filtered.length) {
+        filterState.currentIndex = Math.max(0, filtered.length - 1);
+      }
+      renderSolutions(filtered);
+      renderQuickNavigation(filtered);
+      renderQuickKeyTable(filtered);
+    }
+
+    function getTypeBadgeHTML(type) {
+      if (type === "pg") {
+        return `<span class="px-2.5 py-1 rounded-lg bg-slate-200/80 text-slate-700 text-xs font-semibold">Pilihan Ganda</span>`;
+      }
+      if (type === "pgk") {
+        return `<span class="px-2.5 py-1 rounded-lg bg-amber-100 text-amber-800 text-xs font-semibold">PG Kompleks</span>`;
+      }
+      return `<span class="px-2.5 py-1 rounded-lg bg-sky-100 text-sky-800 text-xs font-semibold">Benar / Salah</span>`;
+    }
+
+    function getTopicBadgeHTML(topic, topicName) {
+      if (topic === "TF") {
+        return `<span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-semibold">${topicName}</span>`;
+      }
+      return `<span class="px-2.5 py-1 rounded-lg bg-indigo-50 text-indigo-700 border border-indigo-200 text-xs font-semibold">${topicName}</span>`;
+    }
+
+    function renderOptionsOrStatements(item) {
+      if (item.type === "pg") {
+        return `
+          <div class="space-y-2.5 pt-1">
+            ${item.options.map((opt) => {
+              const isCorrect = item.correctKeys.includes(opt.key);
+              return `
+                <div class="flex items-start gap-3 p-3.5 rounded-2xl border-2 transition ${
+                  isCorrect
+                    ? "border-brand-600 bg-brand-50/80 shadow-sm"
+                    : "border-slate-200/80 bg-white opacity-80"
+                }">
+                  <span class="w-7 h-7 rounded-xl flex items-center justify-center font-bold text-xs shrink-0 ${
+                    isCorrect ? "bg-brand-600 text-white" : "bg-slate-100 text-slate-600"
+                  }">${opt.key}</span>
+                  <div class="flex-1 text-sm sm:text-[15px] text-slate-800 pt-0.5 flex items-center justify-between gap-2">
+                    <span>${opt.text}</span>
+                    ${isCorrect ? `<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-brand-600 text-white shrink-0">✓ Kunci</span>` : ""}
+                  </div>
+                </div>
+              `;
+            }).join("")}
+          </div>
+        `;
+      }
+
+      if (item.type === "pgk") {
+        return `
+          <div class="space-y-2.5 pt-1">
+            ${item.options.map((opt) => {
+              const isCorrect = item.correctKeys.includes(opt.key);
+              return `
+                <div class="flex items-start gap-3 p-3.5 rounded-2xl border-2 transition ${
+                  isCorrect
+                    ? "border-brand-600 bg-brand-50/80 shadow-sm"
+                    : "border-slate-200/80 bg-white opacity-80"
+                }">
+                  <div class="mt-0.5 w-5 h-5 rounded flex items-center justify-center shrink-0 ${
+                    isCorrect ? "bg-brand-600 text-white" : "border-2 border-slate-300 bg-white"
+                  }">
+                    ${isCorrect ? `<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>` : ""}
+                  </div>
+                  <div class="flex-1 text-sm sm:text-[15px] text-slate-800 flex items-center justify-between gap-2">
+                    <span><strong class="text-brand-700 mr-1">${opt.key}.</strong> ${opt.text}</span>
+                    ${isCorrect ? `<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-brand-600 text-white shrink-0">✓ Benar</span>` : ""}
+                  </div>
+                </div>
+              `;
+            }).join("")}
+          </div>
+        `;
+      }
+
+      // Tipe Benar / Salah
+      return `
+        <div class="overflow-x-auto rounded-2xl border border-slate-200 mt-2">
+          <table class="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr class="bg-slate-100 text-slate-700 border-b border-slate-200">
+                <th class="p-3 font-bold w-10 text-center">No</th>
+                <th class="p-3 font-bold">Pernyataan</th>
+                <th class="p-3 font-bold text-center w-28">Kunci</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 bg-white">
+              ${item.statements.map((stmt, idx) => {
+                const key = item.correctKeys[idx];
+                const isBenar = key === "B";
+                return `
+                  <tr>
+                    <td class="p-3 text-center font-bold text-slate-500">${idx + 1}</td>
+                    <td class="p-3 text-slate-800 leading-relaxed">${stmt}</td>
+                    <td class="p-3 text-center">
+                      <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold ${
+                        isBenar
+                          ? "bg-emerald-100 text-emerald-800 border border-emerald-300"
+                          : "bg-rose-100 text-rose-800 border border-rose-300"
+                      }">
+                        ${isBenar ? "BENAR" : "SALAH"}
+                      </span>
+                    </td>
+                  </tr>
+                `;
+              }).join("")}
+            </tbody>
+          </table>
+        </div>
+      `;
+    }
+
+    function renderSolutions(filtered = getFilteredQuestions()) {
+      const container = document.getElementById("solutions-container");
+      const emptyState = document.getElementById("empty-state");
+      const bottomNav = document.getElementById("cbt-bottom-nav");
+
+      if (filtered.length === 0) {
+        container.innerHTML = "";
+        bottomNav.classList.add("hidden");
+        emptyState.classList.remove("hidden");
+        return;
+      }
+
+      emptyState.classList.add("hidden");
+      bottomNav.classList.remove("hidden");
+
+      const item = filtered[filterState.currentIndex];
+      document.getElementById("nav-pos-current").textContent = filterState.currentIndex + 1;
+      document.getElementById("nav-pos-total").textContent = filtered.length;
+      document.getElementById("btn-prev-soal").disabled = filterState.currentIndex === 0;
+      document.getElementById("btn-next-soal").disabled = filterState.currentIndex === filtered.length - 1;
+
+      container.innerHTML = `
+        <article id="soal-${item.no}" class="bg-white rounded-3xl shadow-sm border border-slate-200/80 overflow-hidden print-break-inside-avoid">
+          <!-- Card Header -->
+          <div class="px-5 sm:px-7 py-4 bg-slate-50/90 border-b border-slate-200/80 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-3.5 py-1.5 rounded-xl bg-brand-600 text-white font-extrabold text-sm">
+                Soal No. ${item.no}
+              </span>
+              ${getTypeBadgeHTML(item.type)}
+              ${getTopicBadgeHTML(item.topic, item.topicName)}
+              ${item.islam ? `<span class="px-2.5 py-1 rounded-lg bg-teal-50 text-teal-700 border border-teal-200 text-[11px] font-semibold">Nilai Islam</span>` : ""}
+            </div>
+            <span class="text-xs font-mono font-semibold text-slate-500">${item.level}</span>
+          </div>
+
+          <!-- Card Body: Stimulus, Pertanyaan, Opsi -->
+          <div class="p-5 sm:p-7 space-y-4">
+            <div class="p-4 rounded-2xl bg-slate-50 border-l-4 border-brand-600 text-sm sm:text-[15px] text-slate-700 leading-relaxed">
+              <span class="block text-[11px] font-bold uppercase tracking-wider text-brand-700 mb-1">Stimulus</span>
+              ${item.stimulus}
+            </div>
+
+            <div class="font-semibold text-slate-900 text-base sm:text-[17px] leading-relaxed">
+              ${item.question}
+            </div>
+
+            ${renderOptionsOrStatements(item)}
+
+            <!-- Kotak Kunci & Pembahasan Langkah demi Langkah -->
+            <div class="pt-3">
+              <div class="rounded-2xl border-2 border-emerald-200 bg-gradient-to-br from-emerald-50/80 to-teal-50/40 overflow-hidden">
+                <div class="px-4 sm:px-5 py-3 bg-emerald-100/70 border-b border-emerald-200 flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex items-center gap-2">
+                    <span class="w-6 h-6 rounded-lg bg-brand-600 text-white flex items-center justify-center text-xs font-bold">✓</span>
+                    <span class="text-xs sm:text-sm font-extrabold text-brand-900">
+                      Kunci Jawaban: <span class="text-brand-700">${item.answerDisplay}</span>
+                    </span>
+                  </div>
+                  <button
+                    type="button"
+                    onclick="toggleSingleExplanation(${item.no})"
+                    class="no-print text-xs font-bold text-brand-700 hover:text-brand-900 underline"
+                  >
+                    Buka / Tutup Langkah
+                  </button>
+                </div>
+
+                <div id="exp-body-${item.no}" class="${filterState.showAllExplanations ? "" : "hidden"} p-4 sm:p-5 space-y-3 text-sm text-slate-800 leading-relaxed">
+                  <p class="text-xs font-extrabold uppercase tracking-wider text-brand-800">
+                    Pembahasan Langkah demi Langkah:
+                  </p>
+                  <ol class="space-y-2.5">
+                    ${item.steps.map((step, sIdx) => `
+                      <li class="flex items-start gap-3 bg-white/80 p-3.5 rounded-xl border border-emerald-200/70">
+                        <span class="w-6 h-6 rounded-full bg-brand-100 text-brand-800 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">
+                          ${sIdx + 1}
+                        </span>
+                        <div class="flex-1 overflow-x-auto">${step}</div>
+                      </li>
+                    `).join("")}
+                  </ol>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      `;
+
+      triggerMathJax([container]);
+    }
+
+    function toggleSingleExplanation(no) {
+      const el = document.getElementById(`exp-body-${no}`);
+      if (el) el.classList.toggle("hidden");
+    }
+
+    function goToFilteredIndex(idx) {
+      filterState.currentIndex = idx;
+      renderCurrentView();
+      closeMobileDrawer();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function openMobileDrawer() {
+      const panel = document.getElementById("nav-drawer-panel");
+      const backdrop = document.getElementById("drawer-backdrop");
+      if (panel) panel.classList.remove("hidden");
+      if (backdrop) backdrop.classList.remove("hidden");
+      document.body.classList.add("overflow-hidden", "lg:overflow-auto");
+    }
+
+    function closeMobileDrawer() {
+      const panel = document.getElementById("nav-drawer-panel");
+      const backdrop = document.getElementById("drawer-backdrop");
+      if (panel) panel.classList.add("hidden");
+      if (backdrop) backdrop.classList.add("hidden");
+      document.body.classList.remove("overflow-hidden", "lg:overflow-auto");
+    }
+
+    function renderQuickNavigation(filtered = getFilteredQuestions()) {
+      const grid = document.getElementById("quick-nav-grid");
+      document.getElementById("nav-filtered-badge").textContent = `${filtered.length} Butir`;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `<p class="col-span-5 text-xs text-slate-400 text-center py-2">Tidak ada nomor soal.</p>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map((item, idx) => {
+        const isCurrent = idx === filterState.currentIndex;
+        const bgClass = item.topic === "TF"
+          ? "bg-emerald-600 hover:bg-emerald-700 text-white"
+          : "bg-indigo-600 hover:bg-indigo-700 text-white";
+        const activeRing = isCurrent ? "ring-2 ring-offset-2 ring-slate-900 scale-105" : "opacity-85 hover:opacity-100";
+        return `
+          <button
+            type="button"
+            onclick="goToFilteredIndex(${idx})"
+            class="h-9 rounded-xl font-bold text-xs flex items-center justify-center shadow-sm transition ${bgClass} ${activeRing}"
+            title="Soal No. ${item.no} (${item.topicName})"
+          >
+            ${item.no}
+          </button>
+        `;
+      }).join("");
+    }
+
+    function renderQuickKeyTable(filtered = getFilteredQuestions()) {
+      const tbody = document.getElementById("quick-key-table");
+      tbody.innerHTML = filtered.map((item, idx) => {
+        const isCurrent = idx === filterState.currentIndex;
+        const shortKey = item.type === "pg"
+          ? item.correctKeys[0]
+          : item.type === "pgk"
+          ? item.correctKeys.join(", ")
+          : item.correctKeys.join(" – ");
+        return `
+          <tr class="${isCurrent ? "bg-brand-50/90 font-semibold" : "hover:bg-slate-50"} cursor-pointer transition" onclick="goToFilteredIndex(${idx})">
+            <td class="p-2.5 font-bold text-slate-700">${item.no}</td>
+            <td class="p-2.5 uppercase text-slate-500 font-semibold">${item.type}</td>
+            <td class="p-2.5 text-slate-600">${item.topic}</td>
+            <td class="p-2.5 font-mono font-bold text-brand-700">${shortKey}</td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    function setupEvents() {
+      document.getElementById("search-input").addEventListener("input", (e) => {
+        filterState.search = e.target.value;
+        filterState.currentIndex = 0;
+        renderCurrentView();
+      });
+
+      document.getElementById("filter-topic").addEventListener("change", (e) => {
+        filterState.topic = e.target.value;
+        filterState.currentIndex = 0;
+        renderCurrentView();
+      });
+
+      document.querySelectorAll(".filter-type-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          filterState.type = btn.getAttribute("data-type");
+          filterState.currentIndex = 0;
+          document.querySelectorAll(".filter-type-btn").forEach((b) => {
+            b.className = "filter-type-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition";
+          });
+          btn.className = "filter-type-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-brand-600 text-white transition";
+          renderCurrentView();
+        });
+      });
+
+      document.getElementById("btn-prev-soal").addEventListener("click", () => {
+        if (filterState.currentIndex > 0) {
+          goToFilteredIndex(filterState.currentIndex - 1);
+        }
+      });
+
+      document.getElementById("btn-next-soal").addEventListener("click", () => {
+        const total = getFilteredQuestions().length;
+        if (filterState.currentIndex < total - 1) {
+          goToFilteredIndex(filterState.currentIndex + 1);
+        }
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (document.activeElement && ["INPUT", "SELECT", "TEXTAREA"].includes(document.activeElement.tagName)) return;
+        if (e.key === "ArrowLeft" && filterState.currentIndex > 0) {
+          goToFilteredIndex(filterState.currentIndex - 1);
+        } else if (e.key === "ArrowRight") {
+          const total = getFilteredQuestions().length;
+          if (filterState.currentIndex < total - 1) {
+            goToFilteredIndex(filterState.currentIndex + 1);
+          }
+        }
+      });
+
+      document.getElementById("btn-toggle-all").addEventListener("click", () => {
+        filterState.showAllExplanations = !filterState.showAllExplanations;
+        document.getElementById("toggle-all-text").textContent = filterState.showAllExplanations
+          ? "Sembunyikan Pembahasan"
+          : "Tampilkan Semua Pembahasan";
+        const mobileLabel = document.getElementById("toggle-all-text-mobile");
+        if (mobileLabel) {
+          mobileLabel.textContent = filterState.showAllExplanations ? "Sembunyikan" : "Tampilkan";
+        }
+        renderCurrentView();
+      });
+
+      const openDrawerBtn = document.getElementById("btn-open-drawer");
+      const closeDrawerBtn = document.getElementById("btn-close-drawer");
+      const drawerBackdrop = document.getElementById("drawer-backdrop");
+      if (openDrawerBtn) openDrawerBtn.addEventListener("click", openMobileDrawer);
+      if (closeDrawerBtn) closeDrawerBtn.addEventListener("click", closeMobileDrawer);
+      if (drawerBackdrop) drawerBackdrop.addEventListener("click", closeMobileDrawer);
+    }
+
+    function resetFilters() {
+      filterState.search = "";
+      filterState.topic = "ALL";
+      filterState.type = "ALL";
+      filterState.currentIndex = 0;
+      document.getElementById("search-input").value = "";
+      document.getElementById("filter-topic").value = "ALL";
+      document.querySelectorAll(".filter-type-btn").forEach((b) => {
+        const isAll = b.getAttribute("data-type") === "ALL";
+        b.className = isAll
+          ? "filter-type-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-brand-600 text-white transition"
+          : "filter-type-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition";
+      });
+      renderCurrentView();
+    }
+
+    function triggerMathJax(elements) {
+      if (window.MathJax && typeof window.MathJax.typesetPromise === "function") {
+        window.MathJax.typesetPromise(elements).catch((err) =>
+          console.warn("MathJax typeset warning:", err)
+        );
+      }
+    }
+  </script>
+</body>
+</html>
